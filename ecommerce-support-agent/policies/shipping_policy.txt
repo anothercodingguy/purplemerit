@@ -1,0 +1,160 @@
+POLICY DOCUMENT: Shipping & Delivery Policy
+Effective Date: January 1, 2025
+Last Updated: January 1, 2025
+
+This document establishes the official Shipping and Delivery Policy for PurpleMerit, Inc. ("the Company," "we," "us," or "our"). This policy applies to all orders placed through our website, mobile application, and any other authorized sales channels. By placing an order, customers ("you" or "your") agree to the shipping and delivery terms outlined in this policy.
+
+Section 1: Domestic Shipping Options and Rates
+
+1.1 The Company offers the following domestic shipping options for orders shipped within the contiguous United States:
+
+    (a) Standard Shipping: Estimated delivery in 5 to 7 business days from the date of shipment. The cost is $5.99 for orders under $50.00. Orders totaling $50.00 or more (after discounts and before tax) qualify for free standard shipping.
+
+    (b) Express Shipping: Estimated delivery in 2 to 3 business days from the date of shipment. The cost is $9.99 per order, regardless of order value. Free express shipping is not available unless specified in a promotional offer.
+
+    (c) Overnight Shipping: Estimated delivery on the next business day from the date of shipment, provided the order is placed before 2:00 PM Eastern Time on a business day. The cost is $19.99 per order. Orders placed after the 2:00 PM cutoff or on weekends and holidays will be shipped the next business day.
+
+    (d) Economy Shipping: Estimated delivery in 8 to 12 business days from the date of shipment. The cost is $3.99 per order. Economy shipping is available for non-time-sensitive orders and is not available for perishable goods or items requiring temperature control.
+
+1.2 Shipping to Alaska, Hawaii, and U.S. territories (Puerto Rico, Guam, U.S. Virgin Islands, American Samoa) is available for standard and express shipping only. An additional surcharge of $8.00 applies for standard shipping and $15.00 for express shipping to these locations. Overnight shipping is not available for these destinations.
+
+1.3 All shipping timeframes represent estimates and are measured in business days (Monday through Friday, excluding federal holidays). The Company does not guarantee specific delivery dates unless explicitly stated in a written confirmation.
+
+Section 2: International Shipping
+
+2.1 The Company ships to over 60 countries worldwide. International shipping is available for most products, subject to the restrictions outlined in Section 8 of this policy.
+
+2.2 International shipping rates and estimated delivery times are as follows:
+    (a) International Standard: Estimated delivery in 10 to 21 business days. Rates start at $14.99 and vary based on destination country, package weight, and dimensions. Exact rates are calculated at checkout.
+    (b) International Express: Estimated delivery in 5 to 10 business days. Rates start at $29.99 and vary based on destination and package specifications.
+
+2.3 All international orders are subject to customs duties, import taxes, value-added taxes (VAT), and other fees imposed by the destination country's government. These charges are the sole responsibility of the customer and are not included in the product price or shipping fee charged by the Company.
+
+2.4 The Company is not responsible for delays caused by customs processing, government inspections, or import restrictions in the destination country. Customers are advised to check their country's import regulations before placing an order.
+
+2.5 International orders that are refused or abandoned at customs will be treated as returns. The customer will be refunded the product cost minus the original and return shipping charges. No refund will be issued for duties or taxes assessed by the destination country.
+
+2.6 The Company declares the full retail value of all items on customs forms. We do not mark packages as "gifts" or reduce declared values to minimize customs charges, as doing so is a violation of international trade regulations.
+
+Section 3: Order Processing and Handling Times
+
+3.1 Orders are processed within 1 to 2 business days from the time of order placement. During peak periods (including but not limited to Black Friday through Cyber Monday, holiday seasons, and major promotional events), processing times may extend to 3 to 5 business days.
+
+3.2 Orders placed on weekends or federal holidays will begin processing on the next business day.
+
+3.3 Order processing includes payment verification, fraud screening, inventory confirmation, picking, packing, and carrier handoff. The shipping transit time begins after the order has been handed off to the carrier.
+
+3.4 Certain items require additional processing time, including:
+    (a) Customized or personalized products: additional 3 to 7 business days for production before shipping.
+    (b) Items shipped directly from a third-party supplier or marketplace partner: additional 2 to 4 business days.
+    (c) Oversized or heavy items requiring freight shipping: additional 2 to 5 business days for coordination.
+
+Section 4: Tracking Information
+
+4.1 A shipping confirmation email containing the tracking number and a link to the carrier's tracking page will be sent to the customer's registered email address once the order has been shipped.
+
+4.2 Tracking information may take up to 24 hours after the shipping confirmation email to become active in the carrier's system. If tracking information has not updated within 48 hours of the shipping confirmation, customers should contact Customer Support.
+
+4.3 For multi-item orders shipped in separate packages, individual tracking numbers will be provided for each shipment.
+
+4.4 The Company uses the following carriers for domestic shipments: USPS, UPS, FedEx, and OnTrac. Carrier selection is determined by the Company based on the shipping method chosen, package dimensions, destination, and service availability. Customers may not select a specific carrier unless using a premium shipping option that specifies the carrier.
+
+4.5 International shipments are handled through DHL, FedEx International, UPS Worldwide, and national postal services in the destination country. Tracking coverage may vary by destination, and tracking updates may be less frequent once the package enters the destination country's postal system.
+
+Section 5: Delivery Signature Requirements
+
+5.1 Orders with a total value exceeding $200.00 (before taxes and shipping) require a signature upon delivery. The carrier will make delivery attempts during normal business hours and will require a recipient signature to release the package.
+
+5.2 If no one is available to sign for the delivery, the carrier will leave a delivery attempt notice and will reattempt delivery according to the terms in Section 6.
+
+5.3 Customers may request signature confirmation on any order regardless of value for an additional fee of $3.50. This option is available at checkout.
+
+5.4 The Company accepts no responsibility for packages marked as delivered with a valid signature. Disputes regarding signed deliveries must be filed directly with the carrier.
+
+5.5 Customers may authorize the carrier to leave signature-required packages at a designated location without a signature by providing written authorization. To do so, customers must submit a Signature Release Request through their account settings or by contacting Customer Support prior to delivery. The Company and carrier are not liable for packages left without a signature per such authorization.
+
+Section 6: Delivery Attempts and Undeliverable Packages
+
+6.1 Carriers will make up to 3 delivery attempts for packages that require a signature or that cannot be left at the delivery location. After the third unsuccessful attempt, the package will be returned to the sender (Company warehouse).
+
+6.2 The timeframe between delivery attempts varies by carrier but is typically 1 business day between each attempt. Customers may contact the carrier directly to arrange a specific delivery time or to redirect the package to a carrier holding facility for pickup.
+
+6.3 Packages returned to the Company due to unsuccessful delivery attempts will be treated as follows:
+    (a) A full refund will be issued minus the original shipping charges and a $7.95 return processing fee.
+    (b) Alternatively, the customer may request reshipment. The customer will be responsible for new shipping charges based on the selected shipping method.
+
+6.4 Packages returned due to an incorrect or incomplete address provided by the customer will not be refunded for shipping charges. The customer may request reshipment at their expense.
+
+6.5 Packages that are unclaimed at a carrier holding facility for more than 10 business days will be returned to the Company and processed per Section 6.3.
+
+Section 7: Address Changes
+
+7.1 Address changes to existing orders are permitted only before the order has been shipped. Once a shipping label has been created and the order has entered the carrier's system, the delivery address cannot be modified by the Company.
+
+7.2 To request an address change, customers must contact Customer Support as soon as possible after placing the order. Address changes requested within the 1-hour cancellation window (as defined in the Order Cancellation Policy) will be processed immediately.
+
+7.3 After an order has shipped, customers may attempt to redirect the package through the carrier's delivery management tools (such as UPS My Choice, FedEx Delivery Manager, or USPS Informed Delivery). Any fees charged by the carrier for package redirection are the customer's responsibility.
+
+7.4 The Company is not responsible for orders delivered to an incorrect address if the customer provided the wrong address at checkout. Customers should verify their shipping address carefully before completing their purchase.
+
+Section 8: Shipping Restrictions
+
+8.1 The following items are subject to shipping restrictions and may not be available for all shipping methods or destinations:
+    (a) Hazardous materials (HazMat), including lithium batteries exceeding 100 watt-hours, flammable liquids, aerosol sprays, and corrosive chemicals. These items can only be shipped via ground transportation and are not eligible for air shipping (express or overnight).
+    (b) Oversized items exceeding 150 pounds or 108 inches in combined length and girth require freight shipping and cannot be shipped via standard parcel carriers. Additional freight charges will be calculated at checkout.
+    (c) Perishable goods are shipped via express or overnight shipping only and are not available for standard, economy, or international shipping.
+    (d) Alcohol, tobacco, and age-restricted items require age verification at delivery and are subject to destination state and local regulations. These items cannot be shipped to states where prohibited by law.
+    (e) Firearms, ammunition, and weapons are not sold or shipped by the Company.
+
+8.2 PO Box addresses have the following limitations:
+    (a) PO Boxes can receive shipments via USPS only. Orders requiring UPS or FedEx delivery cannot be shipped to PO Boxes.
+    (b) Oversized items and items requiring signature confirmation cannot be delivered to PO Box addresses.
+    (c) If a customer provides a PO Box address for an order that cannot be fulfilled via USPS, the Company will contact the customer to obtain an alternate street address. If no alternate address is provided within 3 business days, the order will be cancelled and refunded.
+
+8.3 The Company does not ship to freight forwarding services or international reshipment addresses within the United States. Orders identified as shipping to such addresses may be cancelled at the Company's discretion.
+
+Section 9: Lost Package Claims
+
+9.1 If a package has not been delivered within the expected delivery window and tracking shows no updates for 7 or more consecutive days, customers may file a lost package claim by contacting Customer Support.
+
+9.2 Upon receiving a lost package claim, the Company will initiate an investigation with the shipping carrier. The investigation process takes 5 to 10 business days to complete.
+
+9.3 During the investigation, the carrier may contact the customer directly for additional information regarding the delivery location or circumstances.
+
+9.4 If the investigation determines the package is lost, the customer will be offered the choice of a full refund (including shipping charges) or a replacement shipment at no cost, subject to product availability.
+
+9.5 If the tracking record shows the package was delivered but the customer claims non-receipt, the Company will file a delivery dispute with the carrier. Customers may be required to file a police report for packages valued at $100.00 or more. Resolution of delivery disputes may take up to 15 business days.
+
+9.6 Claims for lost packages must be filed within 30 days of the estimated delivery date. Claims filed after 30 days will not be eligible for refund or replacement.
+
+Section 10: Damaged in Transit
+
+10.1 If a package arrives visibly damaged, the customer should photograph the damage to both the exterior packaging and the product before discarding any packaging materials. Customers should report the damage to Customer Support within 48 hours of delivery.
+
+10.2 The Company will arrange for a replacement or issue a full refund for items damaged in transit at no cost to the customer. Return of the damaged item may be requested, and a prepaid return label will be provided.
+
+10.3 For items with concealed damage (not visible until the product is unpackaged), customers must report the damage within 7 days of delivery. Claims reported after 7 days may be denied or subject to additional review.
+
+10.4 The Company reserves the right to file a damage claim with the carrier and may require the customer to retain the damaged item and packaging until the claim is resolved.
+
+Section 11: Holiday Shipping Cutoff Dates
+
+11.1 To ensure delivery before December 25, the Company publishes annual holiday shipping cutoff dates, typically as follows:
+    (a) Economy Shipping: Orders must be placed by December 5.
+    (b) Standard Shipping: Orders must be placed by December 12.
+    (c) Express Shipping: Orders must be placed by December 18.
+    (d) Overnight Shipping: Orders must be placed by December 22 before 2:00 PM Eastern Time.
+
+11.2 Specific holiday cutoff dates for the current year will be published on the Company's website by November 1. The dates listed in Section 11.1 are approximate guidelines and may be adjusted annually based on carrier schedules and calendar variations.
+
+11.3 The Company does not guarantee delivery by December 25 for orders placed after the published cutoff dates. Late orders will be delivered as quickly as possible but may arrive after the holiday.
+
+11.4 International holiday shipping cutoffs are typically 7 to 10 business days earlier than domestic cutoffs due to extended transit times and customs processing.
+
+Section 12: Policy Modifications
+
+12.1 PurpleMerit reserves the right to modify this Shipping and Delivery Policy at any time. Changes are effective immediately upon publication on our website.
+
+12.2 Shipping rates and delivery estimates are subject to change without notice. The rates in effect at the time of order placement will apply to that order.
+
+12.3 For questions regarding this policy, please contact Customer Support at support@purplemerit.com or call 1-800-555-0199.

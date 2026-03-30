@@ -1,0 +1,137 @@
+POLICY DOCUMENT: Order Cancellation Policy
+Effective Date: January 1, 2025
+Last Updated: January 1, 2025
+
+This document establishes the official Order Cancellation Policy for PurpleMerit, Inc. ("the Company," "we," "us," or "our"). This policy governs the cancellation of orders placed on our website, mobile application, and any other authorized sales channel. By placing an order with the Company, customers ("you" or "your") agree to the cancellation terms set forth herein.
+
+Section 1: Pre-Shipment Cancellation
+
+1.1 Customers may cancel an order at no cost and for any reason before the order has been shipped. Orders cancelled during the pre-shipment phase will receive a full refund of all charges, including item cost, shipping fees, and applicable taxes.
+
+1.2 The Company guarantees cancellation for requests submitted within 1 hour of order placement, provided the order has not already entered the fulfillment process. Cancellation requests submitted within this one-hour window will be processed automatically and a confirmation email will be sent within minutes.
+
+1.3 Cancellation requests submitted after the one-hour window but before shipment will be processed on a best-effort basis. Once an order enters the packing and labeling stage at our fulfillment center, it may no longer be eligible for cancellation. The Company will notify the customer within 2 business hours if a cancellation request cannot be fulfilled.
+
+1.4 To cancel a pre-shipment order, customers may use any of the following methods:
+    (a) Log in to your account on our website and navigate to "Order History," then select "Cancel Order" next to the applicable order.
+    (b) Contact Customer Support at support@purplemerit.com or call 1-800-555-0199 during business hours (Monday through Friday, 8:00 AM to 8:00 PM Eastern Time, and Saturday, 9:00 AM to 5:00 PM Eastern Time).
+    (c) Use the live chat feature on our website or mobile application during business hours.
+
+1.5 Orders with multiple items that are fulfilled from different warehouses may be partially shipped at the time of the cancellation request. In such cases, only the unshipped portions of the order will be cancelled; shipped items will be governed by the post-shipment cancellation terms in Section 2.
+
+Section 2: Post-Shipment Cancellation
+
+2.1 Once an order has shipped and a tracking number has been generated, the order can no longer be cancelled through the standard cancellation process. Post-shipment cancellation requests will be treated as returns and are subject to the terms of the Company's Returns and Refunds Policy.
+
+2.2 Customers who wish to cancel an order that has already shipped have the following options:
+    (a) Refuse delivery of the package when the carrier attempts delivery. The package will be returned to our warehouse, and a refund will be issued minus a $7.95 return shipping deduction.
+    (b) Accept delivery and initiate a standard return through the Returns and Refunds Policy process, including obtaining a Return Merchandise Authorization (RMA) number.
+
+2.3 For post-shipment cancellations, the customer is responsible for any return shipping costs unless the cancellation is due to a Company error. Restocking fees as outlined in the Returns and Refunds Policy may apply.
+
+2.4 If a shipped order is intercepted in transit at the customer's request through carrier intervention services, a carrier intercept fee of $12.50 will be deducted from the refund. Not all orders are eligible for carrier intercept, and the Company does not guarantee successful intercept of any shipment.
+
+Section 3: Partial Order Cancellation
+
+3.1 Customers may cancel individual items from a multi-item order, provided those specific items have not yet been shipped. To request a partial cancellation, customers must contact Customer Support and specify the items to be removed.
+
+3.2 When a partial cancellation is processed, the refund will reflect only the cost of the cancelled items plus any proportional reduction in shipping or tax charges. Any order-level discounts or promotions will be recalculated based on the remaining items.
+
+3.3 If the removal of items from an order causes the remaining order total to fall below a promotional threshold (such as a free shipping minimum of $50.00 or a percentage discount minimum), the corresponding promotion will be revoked. The customer will be notified of any pricing adjustments before the partial cancellation is finalized.
+
+3.4 Partial cancellations cannot be combined with order modifications. If a customer wishes to both cancel items and add new items, the cancellation must be processed first, followed by a new separate order for additional items.
+
+Section 4: Subscription Order Cancellation
+
+4.1 PurpleMerit offers subscription-based purchasing for select products, including auto-replenishment and curated subscription boxes. Customers may cancel a subscription at any time through their account settings or by contacting Customer Support.
+
+4.2 Subscription cancellations take effect at the end of the current billing cycle. No refund will be issued for the current billing period in which the cancellation is requested. For example, if a customer pays on the 1st of each month and cancels on the 15th, the subscription will remain active until the end of that month, and no partial refund will be provided.
+
+4.3 Subscription orders that have already been processed and shipped for the current billing cycle cannot be cancelled and are subject to the post-shipment cancellation terms in Section 2.
+
+4.4 Customers who cancel a subscription within the first 7 days of their initial subscription signup and before the first shipment has been dispatched are eligible for a full refund of the first billing period.
+
+4.5 Annual subscription plans that are cancelled before the end of the annual period will not receive a prorated refund for the remaining months unless the customer purchased the annual plan within the preceding 30 days. In that case, a prorated refund minus a $15.00 early termination processing fee will be issued.
+
+4.6 Pausing a subscription is available as an alternative to cancellation. Subscriptions may be paused for up to 3 consecutive months. After 3 months, the subscription will automatically resume or be cancelled, depending on the customer's preference indicated at the time of pausing.
+
+Section 5: Bulk and Wholesale Order Cancellation
+
+5.1 Orders placed through the Company's bulk or wholesale purchasing program are subject to a cancellation fee of 10% of the total order value if cancelled after order confirmation, regardless of shipment status.
+
+5.2 Bulk orders exceeding $5,000.00 in total value require written cancellation notice sent to wholesale@purplemerit.com at least 5 business days before the scheduled shipment date. Cancellations received fewer than 5 business days before the shipment date will incur the 10% cancellation fee plus any non-recoverable costs already incurred, including custom packaging, labeling, or special handling.
+
+5.3 Bulk orders involving customized or specially sourced products are non-cancellable once production has commenced. If production has not begun, the 10% cancellation fee will apply.
+
+5.4 The cancellation fee for bulk and wholesale orders will be deducted from the refund or invoiced separately to the customer's business account, depending on the payment method used.
+
+Section 6: Pre-Order Cancellation
+
+6.1 Pre-orders may be cancelled at any time before the item ships. Customers will receive a full refund with no cancellation fee.
+
+6.2 If a pre-ordered item's release date is delayed by more than 30 days beyond the original estimated date, the customer will be notified and given the option to cancel for a full refund or maintain the pre-order.
+
+6.3 Pre-order payment authorizations are placed at the time the pre-order is submitted. For credit and debit card payments, the charge is captured when the item ships. If a pre-order is cancelled before the charge is captured, the authorization hold will be released, which may take 3 to 5 business days to reflect on the customer's statement.
+
+6.4 Limited-edition or exclusive pre-order items may have separate cancellation terms specified on the product page at the time of order. Such terms will supersede the general pre-order cancellation policy.
+
+Section 7: Gift Order Cancellation
+
+7.1 Gift orders may be cancelled by the purchaser following the same pre-shipment and post-shipment cancellation procedures outlined in Sections 1 and 2. Only the original purchaser may request the cancellation of a gift order.
+
+7.2 Gift recipients are not authorized to cancel orders on behalf of the purchaser. If a gift recipient does not want the item, they may initiate a return under the Returns and Refunds Policy, and the refund or store credit will be issued according to the original purchaser's preferences.
+
+7.3 If a gift order included a personalized gift message or gift wrapping service, the cost of these add-on services ($3.99 for gift wrapping, $0.00 for gift messages) will be refunded in full if the cancellation occurs before shipment. After shipment, add-on service fees are non-refundable.
+
+7.4 Gift cards sent as gifts cannot be cancelled once the gift card has been delivered electronically to the recipient. Physical gift cards may be cancelled before shipment following standard pre-shipment cancellation procedures.
+
+Section 8: Cancellation During Sales Events
+
+8.1 During major sales events (including but not limited to Black Friday, Cyber Monday, Prime Day equivalents, and seasonal clearance events), cancellation processing times may be extended due to high order volume. The standard one-hour guaranteed cancellation window remains in effect, but best-effort cancellations beyond this window may take up to 4 business hours to process.
+
+8.2 Items purchased during flash sales or limited-time promotions that are cancelled and later re-ordered may not be available at the original promotional price. The Company does not guarantee that promotional pricing will be honored on re-orders following a cancellation.
+
+8.3 Orders placed during sales events that include limited-quantity items are subject to the same cancellation terms. However, cancelled limited-quantity items will be returned to available inventory and may be purchased by other customers. The Company cannot reserve cancelled items for re-order.
+
+Section 9: Company-Initiated Order Cancellation
+
+9.1 The Company reserves the right to cancel any order at its sole discretion for reasons including but not limited to:
+    (a) Suspected fraudulent activity or unauthorized use of a payment method.
+    (b) Pricing errors or product listing inaccuracies, where the displayed price was materially different from the intended price.
+    (c) Inventory discrepancies where the ordered product is no longer available.
+    (d) Violations of the Company's Terms of Service, including exceeding purchase quantity limits.
+    (e) Inability to verify the customer's identity or billing information after reasonable attempts.
+    (f) Orders placed by automated bots or scripts in violation of the Company's acceptable use policy.
+
+9.2 When the Company cancels an order, the customer will receive a full refund of all charges within 3 to 5 business days. The Company will provide a reason for the cancellation via email to the customer's registered email address.
+
+9.3 In the case of pricing errors, the Company may offer the customer the option to purchase the item at the correct price before cancelling the order. The customer is under no obligation to accept the corrected price.
+
+9.4 The Company is not liable for any consequential damages, losses, or inconveniences resulting from a Company-initiated order cancellation.
+
+Section 10: Cancellation Confirmation and Refund Processing
+
+10.1 All cancellation requests, whether initiated by the customer or the Company, will be confirmed via email to the customer's registered email address. The confirmation will include the cancellation reference number, the items cancelled, and the expected refund amount and timeline.
+
+10.2 Refunds for cancelled orders will be processed as follows:
+    (a) Credit and debit card refunds: 3 to 5 business days after cancellation confirmation.
+    (b) PayPal refunds: 1 to 3 business days after cancellation confirmation.
+    (c) Store credit refunds: Within 24 hours of cancellation confirmation.
+    (d) Gift card refunds: Within 24 hours of cancellation confirmation, credited back to the original gift card.
+    (e) Bank transfer or wire refunds: 5 to 10 business days after cancellation confirmation.
+
+10.3 If a refund has not appeared within the expected timeframe, customers should first check with their financial institution, as processing times vary. If the refund is still not reflected after an additional 5 business days beyond the expected window, customers should contact Customer Support with their cancellation reference number for investigation.
+
+10.4 The Company will not issue refunds in the form of cash or check. All refunds will be returned to the original payment method or, at the customer's request, as PurpleMerit Store Credit.
+
+Section 11: Policy Modifications and Governing Terms
+
+11.1 PurpleMerit reserves the right to modify, update, or amend this Order Cancellation Policy at any time without prior notice. Changes will become effective immediately upon posting to our website.
+
+11.2 The cancellation policy in effect at the time of order placement will govern the cancellation terms for that specific order. Subsequent policy changes will not apply retroactively.
+
+11.3 In the event of a conflict between this policy and any other Company policy, the more specific policy shall control. For post-shipment cancellation matters, the Returns and Refunds Policy shall take precedence.
+
+11.4 This policy is governed by the laws of the State of Delaware, without regard to its conflict of laws principles.
+
+For questions regarding this policy, please contact Customer Support at support@purplemerit.com or call 1-800-555-0199.

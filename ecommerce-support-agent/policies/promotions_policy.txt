@@ -1,0 +1,172 @@
+POLICY DOCUMENT: Promotions & Coupon Terms Policy
+Effective Date: January 1, 2025
+Last Updated: January 1, 2025
+
+This document establishes the official Promotions and Coupon Terms Policy for PurpleMerit, Inc. ("the Company," "we," "us," or "our"). This policy governs all promotional offers, coupon codes, loyalty programs, referral incentives, and related marketing programs offered through our website, mobile application, email communications, and any other authorized channels. By using any promotional offer or coupon, customers ("you" or "your") agree to the terms set forth in this policy.
+
+Section 1: Promotional Code General Terms
+
+1.1 Promotional codes (also referred to as promo codes, coupon codes, or discount codes) are issued by the Company at its sole discretion and may provide discounts in the form of a percentage off, fixed dollar amount off, free shipping, or other specified benefits.
+
+1.2 Only one promotional code may be applied per order. Promotional codes cannot be stacked, combined, or used in conjunction with any other promotional code on the same transaction. If a customer attempts to apply multiple codes, only the most recently entered code will be applied, and any previously entered code will be removed.
+
+1.3 Promotional codes must be entered at checkout in the designated "Promo Code" field before the order is submitted. The Company cannot apply promotional codes retroactively to orders that have already been placed and confirmed.
+
+1.4 Promotional codes are valid only during the specified promotion period. Each code has a defined start date and expiration date, which are communicated at the time of distribution. Expired promotional codes will not be honored, reactivated, or extended under any circumstances, including system errors, customer oversight, or service outages during the promotional period.
+
+1.5 The Company reserves the right to void, cancel, or modify any promotional code at any time without prior notice if fraud, technical error, or misuse is suspected. Orders placed using voided promotional codes may be cancelled or adjusted to reflect the correct pricing.
+
+1.6 Promotional codes are non-transferable unless explicitly stated otherwise. Codes distributed to specific customers (such as birthday codes, win-back offers, or targeted email promotions) are intended for use by the designated recipient only.
+
+Section 2: Minimum Purchase Requirements
+
+2.1 Many promotional codes require a minimum purchase amount to be eligible for the discount. The minimum purchase threshold is calculated based on the subtotal of eligible items in the cart after any item-level discounts but before tax and shipping charges.
+
+2.2 Common minimum purchase thresholds include:
+    (a) $25.00 minimum for percentage-based discount codes of 10% or less.
+    (b) $50.00 minimum for percentage-based discount codes between 11% and 25%.
+    (c) $75.00 minimum for percentage-based discount codes of 26% or more.
+    (d) $100.00 minimum for fixed-amount discount codes of $20.00 or more.
+
+2.3 The specific minimum purchase requirement for each promotional code is communicated at the time the code is issued and is displayed during the checkout process. If the cart total does not meet the minimum, the code will not be applied and an error message will be displayed.
+
+2.4 If a partial order cancellation or item return causes the remaining order total to fall below the minimum purchase threshold of a promotional code that was applied, the discount will be revoked and the difference will be deducted from the refund.
+
+Section 3: Excluded Categories and Products
+
+3.1 The following categories and products are excluded from promotional code discounts unless the promotional offer explicitly states otherwise:
+    (a) Gift cards and e-gift cards.
+    (b) Marketplace items sold by third-party sellers on the PurpleMerit platform.
+    (c) Items already on clearance or marked as "Final Sale."
+    (d) Subscription products and subscription box orders.
+    (e) Shipping charges and service fees (gift wrapping, assembly services, etc.).
+    (f) Charitable donations and cause-related purchases.
+    (g) Select premium and luxury brand items as designated by brand agreements.
+
+3.2 Some promotions may have additional category exclusions specific to that offer. These exclusions will be noted in the promotional terms communicated at the time of the offer.
+
+3.3 If a cart contains a mix of eligible and ineligible items, the promotional discount will apply only to the eligible items. The discount will be proportionally allocated across eligible items.
+
+Section 4: Flash Sale Terms
+
+4.1 Flash sales are limited-time promotional events offering significant discounts on select products for a defined period, typically ranging from 2 hours to 48 hours. The exact duration of each flash sale is displayed on the promotional banner or product page.
+
+4.2 Flash sale prices are available only during the specified sale window. Once the flash sale expires, the product will revert to its regular price. The Company does not issue rain checks for flash sale items that sell out or for customers who miss the sale window.
+
+4.3 Flash sale inventory is limited to the quantity on hand at the time the sale begins. The Company does not restock flash sale items at the promotional price. When flash sale inventory is exhausted, the product may remain available at its regular price.
+
+4.4 Flash sale pricing cannot be combined with any promotional code or additional discount. Flash sale items are excluded from price adjustment requests (see Section 8).
+
+4.5 Orders placed during a flash sale are subject to a purchase limit of 5 units per item per customer. Orders exceeding this limit may be partially cancelled or adjusted at the Company's discretion.
+
+4.6 The Company reserves the right to cancel flash sale orders if a pricing error is identified. In such cases, customers will be notified and offered the option to purchase the item at the correct price or receive a full refund.
+
+Section 5: Loyalty Points Program
+
+5.1 The PurpleMerit Rewards Program allows registered customers to earn loyalty points on qualifying purchases. Enrollment is free and automatic for all customers who create an account on our platform.
+
+5.2 Points are earned at a rate of 1 point per $1.00 spent on eligible purchases (based on the net purchase amount after discounts, before tax and shipping). Points are credited to the customer's account within 48 hours of order delivery confirmation.
+
+5.3 Points redemption is as follows: 100 points equals a $5.00 reward. Rewards are issued in $5.00 increments. Partial redemptions below the 100-point threshold are not available. For example, a customer with 250 points may redeem 200 points for a $10.00 reward, with 50 points remaining in their account.
+
+5.4 Loyalty rewards may be applied at checkout like a promotional code. Rewards may be combined with a promotional code on the same order (this is the one exception to the one-code-per-order rule, as rewards are a separate tender type rather than a promotional code).
+
+5.5 Points do not expire as long as the customer's account remains active. An account is considered active if there has been at least one purchase or login within the preceding 12 months. If an account becomes inactive for more than 12 consecutive months, accumulated points may be forfeited after a 30-day reactivation notice is sent to the customer's registered email.
+
+5.6 Points are non-transferable between accounts and have no cash value. Points cannot be sold, bartered, or exchanged for cash.
+
+5.7 Points are not earned on the following: gift card purchases, marketplace items, shipping charges, taxes, items purchased entirely with store credit or gift cards, or items that are subsequently returned for a refund. If an item is returned, the points earned on that purchase will be deducted from the customer's balance.
+
+5.8 The Company reserves the right to modify the points earning rate, redemption value, or program structure with 30 days advance notice to members.
+
+Section 6: Referral Program
+
+6.1 Existing PurpleMerit customers may refer new customers to the platform through the referral program. Each registered customer is assigned a unique referral code accessible through their account dashboard.
+
+6.2 When a new customer (the "referee") creates an account using a referral code and completes their first qualifying purchase of $30.00 or more, the following rewards are issued:
+    (a) The referee receives a $10.00 discount on their first order (applied automatically at checkout when the referral code is used).
+    (b) The referrer receives a $10.00 store credit, credited to their account within 14 days after the referee's first order is delivered and the return window has passed.
+
+6.3 Referral rewards are limited to 20 successful referrals per customer per calendar year, for a maximum earning potential of $200.00 in store credits annually.
+
+6.4 Self-referrals (creating new accounts to use your own referral code) are prohibited and will result in forfeiture of all referral rewards and possible account suspension.
+
+6.5 Referral codes cannot be combined with other promotional codes on the referee's first order. The referral discount is the only discount applicable to the first purchase.
+
+6.6 Referral rewards are subject to clawback if the referee returns their qualifying purchase within the return window. The referrer's store credit will be revoked, and the referee's discount will be deducted from their refund.
+
+Section 7: First-Time Customer Discounts
+
+7.1 New customers who create an account and subscribe to the Company's marketing emails are eligible for a one-time welcome discount of 15% off their first order, with a maximum discount value of $50.00.
+
+7.2 The first-time customer discount code is sent to the customer's email address within minutes of account creation and email subscription confirmation. The code is valid for 30 days from the date of issuance.
+
+7.3 The first-time customer discount is subject to a minimum purchase requirement of $40.00 and is subject to the category exclusions listed in Section 3.
+
+7.4 The first-time customer discount cannot be combined with a referral code discount. If a customer was referred using a referral code, the referral discount will take precedence, and the first-time customer discount code will be voided.
+
+7.5 Only one first-time customer discount may be used per household. Customers who create multiple accounts to obtain multiple first-time discounts will have the duplicate accounts closed and associated orders cancelled.
+
+Section 8: Price Adjustment Policy
+
+8.1 If an item purchased at full price is reduced in price within 7 calendar days of the original purchase date, the customer may request a one-time price adjustment for the difference.
+
+8.2 Price adjustments are available for reductions in the item's regular listed price only. Price adjustments are not available for flash sales, clearance markdowns, promotional code discounts, loyalty rewards, or any other temporary promotional pricing.
+
+8.3 To request a price adjustment, customers must contact Customer Support with their order number and the current lower price within the 7-day window. The adjustment will be issued as a refund to the original payment method within 5 to 7 business days.
+
+8.4 Price adjustments are limited to one adjustment per item per order. If the price drops multiple times within the 7-day window, the adjustment will reflect only the first qualifying price drop.
+
+8.5 The maximum price adjustment per order is $100.00. Orders with a potential price adjustment exceeding $100.00 will be capped at $100.00.
+
+Section 9: Gift Card Terms
+
+9.1 PurpleMerit gift cards are available in physical and electronic (e-gift card) formats. Gift cards may be purchased in denominations ranging from $10.00 to $500.00.
+
+9.2 Gift cards do not expire. There are no dormancy fees, service fees, or other charges that diminish the value of a gift card over time, in accordance with applicable federal and state laws.
+
+9.3 Gift cards are non-refundable and cannot be returned for cash or credit, except where required by applicable law. In jurisdictions where cash-back for gift cards with low balances is required by law, customers may request a cash refund for gift card balances of $5.00 or less.
+
+9.4 Gift cards may be used as a payment method for any purchase on the PurpleMerit platform, including items in excluded promotional categories. Multiple gift cards may be applied to a single order.
+
+9.5 Gift cards cannot be used to purchase other gift cards. Gift cards cannot be reloaded.
+
+9.6 Lost or stolen physical gift cards will be replaced if the customer can provide the original purchase receipt and the gift card number. Electronic gift cards that have not been redeemed may be reissued to a new email address upon verification of the original purchaser's identity.
+
+9.7 The Company is not responsible for unauthorized use of gift cards. Gift cards should be treated as cash and safeguarded accordingly.
+
+Section 10: Seasonal and Site-Wide Sale Policies
+
+10.1 The Company conducts seasonal sales events throughout the year, including but not limited to: New Year's Sale (January), Spring Sale (March-April), Summer Clearance (June-July), Back-to-School Sale (August), Black Friday and Cyber Monday (November), and Holiday Sale (December).
+
+10.2 During site-wide sales, the advertised discount applies automatically to eligible items in the cart. No promotional code is required unless specified.
+
+10.3 Site-wide sale discounts cannot be combined with item-specific promotional codes. If a customer enters a promotional code during a site-wide sale, the system will apply whichever discount provides the greater value on the order total.
+
+Section 11: Employee Discount Limitations
+
+11.1 Eligible Company employees receive a 25% discount on most items, subject to a monthly purchase cap of $500.00 in pre-discount merchandise value.
+
+11.2 Employee discounts cannot be combined with any promotional codes, flash sale pricing, clearance pricing, or site-wide sale discounts. The employee discount is applied independently and is not stackable.
+
+11.3 Employee discounts are for personal use only. Purchases made with an employee discount may not be resold. Violation of this policy may result in revocation of the discount privilege and disciplinary action.
+
+11.4 Employee discounts are excluded from the following: gift cards, marketplace items, electronics with a manufacturer-imposed minimum advertised price (MAP), and select luxury brands.
+
+Section 12: Bundle Deal Terms
+
+12.1 The Company offers bundle deals where customers can purchase curated sets of products at a combined discounted price. Bundle pricing is displayed on the bundle product page and represents a discount compared to purchasing each item individually.
+
+12.2 Bundle deals cannot be modified. Customers may not substitute, add, or remove individual items from a pre-configured bundle. Custom bundle creation is not available.
+
+12.3 Bundle discounts are automatically applied at checkout and cannot be combined with promotional codes. Loyalty points are earned on the net bundle price.
+
+12.4 Returns of bundle items must include the complete bundle. Individual items within a bundle cannot be returned separately. If a customer wishes to return only part of a bundle, the refund will be calculated at the individual item price (not the discounted bundle price) and the difference between the bundle discount and individual pricing will be deducted.
+
+Section 13: Policy Modifications
+
+13.1 PurpleMerit reserves the right to modify this Promotions and Coupon Terms Policy at any time without prior notice. Changes take effect immediately upon publication on our website.
+
+13.2 Promotional offers that were valid at the time of order placement will be honored for that order, even if the promotion is subsequently modified or terminated.
+
+13.3 For questions regarding this policy, please contact Customer Support at support@purplemerit.com or call 1-800-555-0199.

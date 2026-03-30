@@ -1,0 +1,161 @@
+POLICY DOCUMENT: Perishables & Food Items Policy
+Effective Date: January 1, 2025
+Last Updated: January 1, 2025
+
+This policy governs the sale, shipment, delivery, and return of all perishable and food items sold through our platform. All customers, vendors, and fulfillment partners must adhere to these guidelines. Failure to comply with the stated procedures may result in denied claims, account suspension, or regulatory action.
+
+Section 1: Scope and Definitions
+
+1.1 This policy applies to all items categorized as perishable, including but not limited to: fresh produce, dairy products, raw and cooked meats, seafood, frozen meals, baked goods, chocolates and confections, fresh flowers, and any product with a manufacturer-stated shelf life of fewer than 90 days.
+
+1.2 "Cold chain" refers to the unbroken series of refrigerated production, storage, and distribution activities that maintain a product within its required temperature range from origin to final delivery.
+
+1.3 "Ambient perishables" are items that do not require refrigeration but have a limited shelf life, such as fresh bread, certain fruits, and unprocessed grains. These items are subject to Sections 1 through 8 of this policy but are exempt from cold chain documentation requirements in Section 13.
+
+1.4 "Frozen items" are defined as products that must be stored and transported at or below 0 degrees Fahrenheit (-18 degrees Celsius). "Refrigerated items" must be maintained between 33 and 40 degrees Fahrenheit (1 to 4 degrees Celsius).
+
+Section 2: Temperature-Sensitive Shipping Requirements
+
+2.1 All refrigerated and frozen perishable items must be shipped in insulated packaging rated to maintain required temperatures for a minimum of 48 hours under ambient conditions of up to 90 degrees Fahrenheit.
+
+2.2 Frozen items must include a minimum of two gel ice packs per package, or dry ice weighing no less than 5 pounds for shipments expected to be in transit longer than 18 hours.
+
+2.3 Overnight or expedited shipping (1-2 business day delivery) is mandatory for all frozen items. Standard ground shipping is not available for frozen products regardless of distance.
+
+2.4 Refrigerated items within a 200-mile radius of the fulfillment center may be shipped via 2-day ground service. All other refrigerated shipments require overnight delivery.
+
+2.5 During summer months (June 1 through September 15), all perishable shipments must include an additional ice pack and upgraded insulation liner. A seasonal surcharge of $4.99 applies automatically to perishable orders placed during this period.
+
+2.6 Vendors who fulfill perishable orders must maintain shipping logs documenting packaging materials used, internal package temperature at time of sealing, and carrier pickup time. These records must be retained for 180 days.
+
+Section 3: Delivery Window Guarantees
+
+3.1 All perishable deliveries are scheduled within a 4-hour delivery window. Customers will receive an estimated delivery window via email and SMS notification no later than 6:00 AM on the day of delivery.
+
+3.2 The customer or a designated recipient must be present at the delivery address to receive perishable shipments. Perishable items will not be left unattended at the door, in a mailbox, or with a building concierge unless the customer has provided explicit written authorization through their account delivery preferences.
+
+3.3 If the customer is not available during the delivery window, the carrier will attempt one redelivery the following business day at no additional charge. If the second delivery attempt fails, the order will be returned to the fulfillment center and the customer will receive a refund minus the original shipping cost.
+
+3.4 If a delivery falls outside the guaranteed 4-hour window due to carrier delay, the customer is entitled to a full refund of shipping charges and a $10 credit toward a future perishable order.
+
+Section 4: Spoilage and Damage Claims
+
+4.1 Customers must report spoilage or damage within 24 hours of delivery. Claims submitted after 24 hours will not be eligible for refund or replacement, except in documented cases of concealed damage or latent spoilage not discoverable upon reasonable initial inspection.
+
+4.2 All spoilage and damage claims require photographic evidence. The customer must submit a minimum of two clear photographs: one showing the overall condition of the packaging and one showing the affected item(s) in detail. Photos must include a visible date stamp or be accompanied by metadata confirming the date of capture.
+
+4.3 For claims involving temperature-related spoilage, the customer may be asked to provide a temperature reading of the item using a food thermometer. This is not mandatory but will expedite claim processing.
+
+4.4 Claims are processed within 3 business days of submission. Approved claims will be fulfilled within 5 business days.
+
+Section 5: Replacement vs. Refund Options
+
+5.1 For spoiled or damaged perishable items with an original purchase price of $75.00 or less (per item), the customer may choose between a full replacement or a full refund to the original payment method.
+
+5.2 For items with an original purchase price exceeding $75.00, only a full refund to the original payment method is available. Replacement is not offered for high-value perishable items due to the logistical risk of repeat spoilage during shipping.
+
+5.3 Replacement shipments are sent via the same expedited shipping method as the original order at no additional cost to the customer. If the replacement item is out of stock, the customer will receive a full refund automatically.
+
+5.4 Customers who receive three or more replacements for the same item within a 60-day period may be transitioned to refund-only status for that item category pending a quality investigation.
+
+Section 6: Items Arrived Melted, Thawed, or at Incorrect Temperature
+
+6.1 If a frozen item arrives thawed or a refrigerated item arrives above 40 degrees Fahrenheit, the customer should not consume the product and must report the issue within 24 hours per Section 4.1.
+
+6.2 Melted or thawed items qualify for automatic claim approval without further investigation, provided photographic evidence is submitted. The customer will receive the full purchase price plus shipping costs as a refund.
+
+6.3 Partially melted items, such as chocolates or ice cream that show signs of softening but are not fully compromised, are eligible for a 50% refund or a full replacement at the customer's discretion, for items priced at $75.00 or below.
+
+6.4 The platform reserves the right to investigate the carrier and vendor when melted or thawed claims exceed 5% of total perishable deliveries in any given month. Vendors with a spoilage rate above 8% may be suspended from perishable listings.
+
+Section 7: Allergen and Labeling Responsibility
+
+7.1 All vendors listing perishable food items must provide complete allergen information in compliance with FDA Food Allergen Labeling and Consumer Protection Act (FALCPA) requirements. This includes clear identification of the eight major allergens: milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, and soybeans, as well as sesame as required by the FASTER Act.
+
+7.2 Allergen information must be displayed on both the product listing page and the physical product label. Discrepancies between online and physical labeling are a violation of vendor terms and will result in immediate listing removal.
+
+7.3 The platform is not liable for allergic reactions resulting from inaccurate vendor labeling. However, all reported allergen incidents will be escalated to the food safety team within 2 hours of receipt. Affected listings will be suspended pending investigation.
+
+7.4 Customers who experience an adverse reaction due to mislabeled allergens are entitled to a full refund, reimbursement of documented medical expenses up to $500, and referral to the vendor's liability insurance carrier for additional claims.
+
+Section 8: Shelf-Life Guarantees
+
+8.1 All perishable items delivered to customers must have a minimum of 5 days of remaining shelf life from the date of delivery, as determined by the manufacturer's printed expiration, best-by, or use-by date.
+
+8.2 Items arriving with fewer than 5 days of remaining shelf life are eligible for a full refund or replacement regardless of whether the product is otherwise in acceptable condition.
+
+8.3 Vendors must ship products with a minimum of 10 days remaining shelf life at the time of fulfillment to ensure compliance with the 5-day delivery guarantee, accounting for transit time.
+
+8.4 Products with no printed expiration date must include a pack date on the label. The platform applies default shelf-life assumptions: 7 days for baked goods, 5 days for fresh dairy, 3 days for raw seafood, and 14 days for cured or smoked meats.
+
+Section 9: Non-Returnable Nature of Perishable Items
+
+9.1 All perishable sales are final once the item has been delivered in acceptable condition, meaning within required temperature range, with adequate remaining shelf life, with intact packaging, and matching the product description.
+
+9.2 Customers may not return perishable items for reasons of taste preference, change of mind, or ordering error. These are non-refundable and non-exchangeable.
+
+9.3 If the customer refuses delivery at the door due to visible damage to the outer packaging, the shipment will be returned and the customer will receive a full refund within 5 business days.
+
+Section 10: Partial Order Spoilage
+
+10.1 If a multi-item perishable order arrives with some items spoiled and others in acceptable condition, the customer is entitled to a refund or replacement only for the affected items, not the entire order.
+
+10.2 If spoilage of one item has contaminated adjacent items in the same package (for example, leaking raw meat onto produce), all contaminated items are eligible for claim.
+
+10.3 Shipping charges for partially spoiled orders will be refunded on a prorated basis. If more than 50% of items by value are spoiled, the full shipping cost will be refunded.
+
+Section 11: Recurring Subscription Deliveries for Perishables
+
+11.1 Customers may enroll in recurring subscription deliveries for eligible perishable items at intervals of weekly, biweekly, or monthly. Subscriptions receive a 5% discount on each recurring order.
+
+11.2 Subscription orders are charged 48 hours before the scheduled ship date. Customers may skip, pause, or cancel a subscription at any time before the charge is processed without penalty.
+
+11.3 If a subscription delivery results in a spoilage claim, the next scheduled delivery will include an automatic $5.00 credit applied at checkout.
+
+11.4 Subscriptions are automatically paused after two consecutive spoilage claims on the same item. The customer will be notified and must actively choose to resume the subscription.
+
+11.5 Seasonal items included in subscriptions will be automatically substituted with comparable alternatives when unavailable, unless the customer has disabled auto-substitution in their account preferences. Substituted items will not exceed the original item price by more than 10%.
+
+Section 12: Seasonal Item Availability
+
+12.1 Certain perishable items are available only during specific seasons. The platform does not guarantee year-round availability for items tagged as seasonal.
+
+12.2 Seasonal items that go out of stock after an order is placed will be refunded automatically. The customer will be notified within 24 hours of the stock-out and the refund will process within 3 business days.
+
+12.3 Pre-orders for upcoming seasonal items may be placed up to 30 days in advance. Pre-order charges are not processed until the item ships.
+
+Section 13: Food Safety Incident Procedures
+
+13.1 Any report of foodborne illness, foreign object contamination, or undeclared allergen constitutes a food safety incident and triggers immediate escalation.
+
+13.2 Tier 1 support agents must escalate food safety incidents to the dedicated Food Safety Response Team within 1 hour of receiving the report. The Food Safety Response Team operates 24 hours a day, 7 days a week.
+
+13.3 Upon receiving a food safety report, the affected product listing will be suspended within 2 hours pending investigation. All customers who purchased the same product lot within the previous 14 days will be notified via email within 24 hours.
+
+13.4 The platform will cooperate fully with FDA, USDA, and state health department investigations. All relevant order, shipping, and vendor records will be preserved and made available upon lawful request.
+
+13.5 Customers reporting food safety incidents are entitled to an immediate full refund, a $50 goodwill credit, and reimbursement of documented medical expenses up to $500 while the investigation is pending.
+
+Section 14: International Perishable Restrictions
+
+14.1 Perishable food items cannot be shipped to international destinations. This restriction applies to all countries and territories outside the 50 United States and the District of Columbia.
+
+14.2 Perishable shipments to Alaska, Hawaii, and U.S. territories (Puerto Rico, Guam, U.S. Virgin Islands) are available on a limited basis. Only overnight air shipping is permitted for these destinations, and an additional surcharge of $14.99 applies.
+
+14.3 Certain fresh produce, raw meats, and dairy items are further restricted from shipment to Hawaii due to state agricultural import regulations. Restricted items are flagged at checkout.
+
+14.4 Customers with international shipping addresses will see perishable items marked as unavailable in their cart. If an international order containing perishable items is placed in error, it will be canceled and fully refunded within 24 hours.
+
+Section 15: Cold Chain Documentation Requirements
+
+15.1 Vendors must maintain continuous cold chain documentation from the point of production or storage through carrier handoff. Documentation must include: storage facility temperature logs (recorded at minimum every 4 hours), packaging internal temperature at time of seal, carrier pickup time, and temperature monitor readings if included in the package.
+
+15.2 Shipments exceeding $150 in perishable value must include a disposable temperature indicator inside the package. The indicator must be visible to the customer upon opening without disturbing the product.
+
+15.3 Carriers contracted for perishable delivery must provide vehicle temperature logs for refrigerated and frozen shipments upon request. Logs must be retained for a minimum of 90 days.
+
+15.4 In the event of a disputed spoilage claim, cold chain documentation will be reviewed as primary evidence. If documentation is incomplete or unavailable, the claim will be resolved in the customer's favor.
+
+15.5 Vendors who fail to maintain cold chain documentation for three or more shipments in a 30-day period will receive a formal warning. A second violation within 90 days will result in suspension from perishable item listings for a minimum of 60 days.
+
+END OF POLICY DOCUMENT

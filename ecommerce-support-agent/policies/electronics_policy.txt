@@ -1,0 +1,165 @@
+POLICY DOCUMENT: Electronics Return & Warranty Policy
+Effective Date: January 1, 2025
+Last Updated: January 1, 2025
+
+This policy governs the return, exchange, warranty, and post-sale support for all electronics sold through our platform. Electronics are defined as any product containing electronic circuits, components, or batteries, including but not limited to: computers, laptops, tablets, smartphones, televisions, audio equipment, cameras, gaming consoles, wearable devices, smart home devices, drones, and related accessories. This policy supersedes the general return policy for all items classified as electronics.
+
+Section 1: Standard Return Window for Electronics
+
+1.1 The return window for electronics is 15 calendar days from the date of delivery, which is shorter than the general merchandise return window of 30 days. The delivery date is defined as the date the carrier confirms delivery, as reflected in the tracking record.
+
+1.2 Return requests must be initiated through the customer's account portal or by contacting customer support before the 15-day window expires. Items received at our return facility after the window has closed will be refused and returned to the customer at their expense.
+
+1.3 Electronics purchased during promotional events (Black Friday, Cyber Monday, holiday sales) are subject to the same 15-day return window, calculated from the delivery date, not the purchase date. No extensions are granted for promotional purchases.
+
+1.4 The 15-day return window applies to both new and refurbished electronics unless otherwise specified in the product listing or in Section 11 of this policy.
+
+Section 2: Opened Electronics Restocking Fee
+
+2.1 Electronics returned in opened condition are subject to a 15% restocking fee, deducted from the refund amount. The restocking fee applies when the original factory seal, shrink wrap, or tamper-evident packaging has been broken.
+
+2.2 The restocking fee is calculated on the item purchase price before tax and shipping. For example, an item purchased for $499.99 would incur a restocking fee of $75.00, resulting in a refund of $424.99 plus applicable tax.
+
+2.3 The restocking fee is waived in the following circumstances: the item is defective or malfunctioning, the item received does not match the product listing description, the item was damaged during shipping, or the item qualifies as Dead on Arrival per Section 3.
+
+2.4 Items returned in unopened, factory-sealed condition within the 15-day return window receive a full refund with no restocking fee.
+
+2.5 The restocking fee applies per item. Bundled electronics packages where individual items have been opened will have the 15% fee applied to each opened component separately.
+
+Section 3: Dead on Arrival (DOA) Policy
+
+3.1 An item is classified as Dead on Arrival if it fails to power on, boot up, or perform its primary function upon first use out of the box. DOA status must be reported within 48 hours of delivery.
+
+3.2 DOA items are eligible for a full refund or a direct replacement at the customer's choice. No restocking fee is applied to DOA returns regardless of whether the packaging has been opened.
+
+3.3 To initiate a DOA claim, the customer must contact support within the 48-hour window and provide: order number, a description of the issue, and confirmation that the item was plugged in or charged as appropriate. A support agent may request a brief video (under 60 seconds) demonstrating the defect.
+
+3.4 Approved DOA claims are processed on an expedited basis. Replacement items ship within 1 business day via express delivery at no cost. Refunds are processed within 2 business days of receiving the returned item.
+
+3.5 If the same product model has a DOA rate exceeding 3% within any 30-day period, the listing will be flagged for quality review and may be temporarily suspended.
+
+Section 4: Manufacturer Warranty vs. Platform Warranty
+
+4.1 Electronics sold directly by the platform (first-party items) are covered by the platform warranty for the first 12 months from the date of delivery. During this period, the customer should contact platform support for all warranty claims rather than the manufacturer.
+
+4.2 After the initial 12-month platform warranty period, any remaining manufacturer warranty coverage applies. The customer must contact the manufacturer directly for warranty service during this period. The platform will provide proof-of-purchase documentation upon request to facilitate manufacturer warranty claims.
+
+4.3 Electronics sold by third-party marketplace sellers are covered exclusively by the manufacturer warranty. The platform does not provide warranty coverage for third-party seller items unless the seller has enrolled in our Marketplace Warranty Program, which is indicated by a badge on the product listing.
+
+4.4 Platform warranty covers defects in materials and workmanship under normal use. It does not cover damage caused by accidents, misuse, unauthorized modification, liquid exposure, or use outside the product's intended operating conditions.
+
+4.5 Warranty repairs are performed at platform-authorized service centers. The customer is responsible for shipping the item to the service center; return shipping after repair is covered by the platform. Typical warranty repair turnaround is 10 to 15 business days.
+
+Section 5: Extended Warranty Purchase Option
+
+5.1 Customers may purchase an extended warranty plan at the time of purchase or within 30 days of delivery. Extended warranty plans are not available for purchase after the 30-day post-delivery window.
+
+5.2 Extended warranty pricing is tiered based on the item's purchase price:
+    - Items valued at $50.00 to $199.99: $29.99 for 2 additional years of coverage.
+    - Items valued at $200.00 to $499.99: $59.99 for 2 additional years of coverage.
+    - Items valued at $500.00 to $999.99: $99.99 for 3 additional years of coverage.
+    - Items valued at $1,000.00 and above: $149.99 for 3 additional years of coverage.
+
+5.3 Extended warranty coverage begins on the day after the standard manufacturer or platform warranty expires. There is no gap or overlap in coverage periods.
+
+5.4 Extended warranty covers mechanical and electrical failures, battery degradation below 50% of original capacity, and display defects including dead pixels exceeding the manufacturer's acceptable threshold.
+
+5.5 Extended warranty claims are handled by our warranty partner. Customers must initiate claims through their account portal and will receive a prepaid shipping label within 24 hours of claim approval. Deductibles do not apply.
+
+5.6 Extended warranty plans are non-refundable once the standard warranty period has expired. Plans may be refunded in full within the standard warranty period if the customer has not filed any extended warranty claims.
+
+Section 6: Battery and Accessory Exclusions
+
+6.1 Batteries, whether internal or removable, are warranted for 6 months from the date of delivery. After 6 months, battery degradation is considered normal wear and is not covered under the standard platform or manufacturer warranty.
+
+6.2 Accessories included with electronics (chargers, cables, earbuds, cases, styluses, remote controls) are warranted for 90 days from the date of delivery. After 90 days, replacement accessories must be purchased separately.
+
+6.3 Third-party batteries and accessories are not covered by any platform warranty, even if used with a platform-warranted device. Use of third-party batteries or uncertified accessories that results in device damage may void the device warranty.
+
+Section 7: Diagnostic Requirements Before Return
+
+7.1 Before initiating a return for a malfunctioning electronic item, the customer must attempt basic troubleshooting as directed by customer support. This may include: restarting the device, performing a factory reset, checking cable connections, updating firmware or software, and testing with a different power outlet or cable.
+
+7.2 Customer support will guide the customer through relevant troubleshooting steps during the support interaction. Troubleshooting typically takes 10 to 20 minutes.
+
+7.3 If the issue is resolved through troubleshooting, no return is necessary. The support interaction will be documented in the customer's account for future reference.
+
+7.4 If troubleshooting does not resolve the issue, the support agent will authorize the return and provide a Return Merchandise Authorization (RMA) number. Returns shipped without a valid RMA number will be refused.
+
+7.5 Customers who refuse to perform basic troubleshooting may still return the item within the 15-day window, but the standard 15% restocking fee will apply even if the item is later found to be defective. This fee will be refunded if diagnostics at our facility confirm a hardware defect.
+
+Section 8: Software-Related Issues Exclusion
+
+8.1 Returns and warranty claims are not accepted for issues caused solely by software, including but not limited to: operating system bugs, application crashes, slow performance due to installed software, malware or virus infections, and incompatibility with third-party software or services.
+
+8.2 If a customer reports an issue that support determines to be software-related, the agent will provide guidance on resolving the software issue or direct the customer to the software publisher's support resources.
+
+8.3 If there is ambiguity about whether an issue is hardware or software related, the customer may ship the item for diagnostic evaluation. If the issue is confirmed as software-only, the item will be returned to the customer and a diagnostic fee of $35.00 will be charged.
+
+8.4 Pre-installed software that fails to activate or function upon initial setup due to a licensing or provisioning error on the platform's part is not considered a software-related exclusion and will be resolved at no cost to the customer.
+
+Section 9: Data Wiping Requirement Before Return
+
+9.1 Customers must remove all personal data from electronic devices before returning them. This includes performing a factory reset, signing out of all accounts (cloud accounts, streaming services, email), and removing any external storage media (SD cards, SIM cards, USB drives).
+
+9.2 The platform is not responsible for any personal data remaining on returned devices. Returned devices may be resold, refurbished, recycled, or disposed of, and any residual data may be irretrievably lost or exposed.
+
+9.3 If a returned device is found to have activation locks enabled (such as Apple Find My iPhone, Google Factory Reset Protection, or Samsung Find My Mobile), the return will be placed on hold and the customer will be contacted. The customer must remove the lock within 10 business days or the device will be returned to them and the refund canceled.
+
+9.4 Customer support agents must remind every customer of the data wiping requirement during the return authorization process. This reminder must be documented in the case notes.
+
+Section 10: High-Value Electronics Procedures
+
+10.1 Electronics with a purchase price exceeding $1,000.00 are classified as high-value items and are subject to enhanced handling procedures at every stage.
+
+10.2 High-value electronics require signature confirmation upon delivery. The carrier will not leave high-value items at the delivery address without an in-person signature. If the customer is unavailable, the carrier will attempt redelivery the following business day up to three attempts.
+
+10.3 Returns of high-value electronics require a physical inspection at our returns facility before a refund is issued. The inspection verifies: completeness of all included accessories and components, absence of physical damage not reported by the customer, matching serial numbers between the returned item and the original sale record, and absence of activation locks.
+
+10.4 High-value electronics inspections are completed within 5 business days of receipt at the facility. The customer will receive email notification of the inspection result and refund status.
+
+10.5 If the inspection reveals discrepancies (missing components, unreported damage, serial number mismatch), the refund amount may be adjusted or the return may be denied entirely. The customer will be notified of the specific findings and may appeal per Section 14.
+
+Section 11: Refurbished Electronics Policy
+
+11.1 Refurbished electronics are items that have been returned, inspected, repaired if necessary, tested, and repackaged for resale. All refurbished items are clearly labeled as "Certified Refurbished" on the product listing and on the product packaging.
+
+11.2 Refurbished electronics carry a 90-day platform warranty from the date of delivery, covering the same defects as the standard platform warranty described in Section 4.4.
+
+11.3 Refurbished electronics are graded on a three-tier scale: Grade A (like new, no visible cosmetic imperfections), Grade B (minor cosmetic wear such as light scratches, fully functional), and Grade C (noticeable cosmetic wear, fully functional, sold at a deeper discount). The grade is displayed on the product listing.
+
+11.4 The 15-day return window and 15% restocking fee apply to refurbished electronics identically to new electronics.
+
+11.5 Extended warranty plans are available for refurbished Grade A and Grade B items only. Grade C items are not eligible for extended warranty coverage.
+
+Section 12: Pre-Owned Electronics
+
+12.1 Pre-owned electronics are items sold by third-party sellers through our marketplace that have been previously used and are not refurbished by the platform. These items are listed in "Pre-Owned" condition.
+
+12.2 Pre-owned electronics are covered by the third-party seller's return policy, which must provide a minimum 7-day return window as required by marketplace seller standards.
+
+12.3 The platform does not provide warranty coverage for pre-owned items. Any warranty claims must be directed to the original manufacturer, and coverage availability depends on the manufacturer's transferability policy.
+
+12.4 Pre-owned items must have accurate condition descriptions including any functional limitations, cosmetic damage, battery health percentage (if applicable), and remaining manufacturer warranty (if any). Sellers who misrepresent pre-owned item conditions are subject to marketplace penalties including listing removal and account suspension.
+
+Section 13: Serial Number Verification
+
+13.1 All electronics returns are subject to serial number verification. The serial number of the returned item must match the serial number recorded at the time of original sale.
+
+13.2 Serial numbers are captured at the point of fulfillment and stored in the order record. When a return is received, the serial number is scanned and compared before any refund is processed.
+
+13.3 If the serial number does not match, the return will be flagged for investigation. The item will not be refunded and will be held for up to 30 days while the discrepancy is investigated. If the customer cannot provide a satisfactory explanation, the item will be returned to the customer and the return will be denied.
+
+13.4 Customers must not remove, obscure, or alter serial number labels on electronic items. Items with tampered serial numbers are ineligible for return, warranty service, or any form of credit.
+
+Section 14: Activation Lock Check Requirements
+
+14.1 Before accepting a return of any smartphone, tablet, laptop, or wearable device, customer support must verify that all activation locks and device management profiles have been removed.
+
+14.2 During the return authorization process, the customer must confirm that they have: signed out of iCloud, Google, Samsung, or Microsoft accounts; disabled Find My Device or equivalent features; removed any mobile device management (MDM) profiles; and performed a factory reset.
+
+14.3 Returns received with activation locks still enabled will not be processed. The customer will be contacted via email and phone and given 10 business days to remotely disable the lock. If the lock is not removed within 10 business days, the device will be shipped back to the customer at their expense and the refund will be canceled.
+
+14.4 Repeated returns with activation locks enabled (three or more occurrences within 12 months) may result in the customer's return privileges being restricted. Customers unable to remove an activation lock due to a forgotten password must provide proof of ownership (original receipt, government ID matching the account holder) to initiate the manufacturer's recovery process.
+
+END OF POLICY DOCUMENT

@@ -1,0 +1,143 @@
+POLICY DOCUMENT: Dispute Resolution Policy
+Effective Date: January 1, 2025
+Last Updated: January 1, 2025
+
+This document sets forth the official Dispute Resolution Policy for all orders placed through the platform. It governs the process by which customers may file disputes related to damaged, incorrect, missing, or defective items and outlines the procedures, timelines, evidence requirements, and resolution pathways available. All customer service representatives must adhere to this policy without exception unless explicitly authorized by a senior team lead or manager.
+
+Section 1: Dispute Filing Timeline and Eligibility
+
+1.1 Customers may file a dispute within thirty (30) calendar days from the confirmed delivery date of their order. The delivery date is defined as the date on which the carrier scan confirms delivery to the shipping address on record, or the date on which the customer acknowledges receipt, whichever is earlier.
+
+1.2 Disputes filed after the 30-day window will not be accepted unless the customer can demonstrate extenuating circumstances such as hospitalization, natural disaster, or military deployment. In such cases, the dispute window may be extended by an additional fifteen (15) calendar days at the discretion of the senior resolution team.
+
+1.3 Pre-delivery disputes (e.g., items marked as delivered but not received) must be filed within seven (7) calendar days of the carrier's delivery confirmation. After this window, the claim is reclassified as a lost package investigation rather than a dispute.
+
+1.4 Orders placed using guest checkout are eligible for disputes, provided the customer can supply the order confirmation number and the email address used at the time of purchase.
+
+Section 2: Types of Disputes
+
+2.1 Damaged Items: The item arrived in a condition that renders it unusable, materially different from its listed condition, or with cosmetic damage that was not disclosed in the product listing. This includes damage caused during transit.
+
+2.2 Incorrect Items: The customer received an item that does not match the product ordered. This includes wrong size, wrong color, wrong model, or an entirely different product. Minor variations in packaging or bundled promotional items do not qualify as incorrect items.
+
+2.3 Missing Items from Order: One or more items listed on the order confirmation and packing slip are not present in the delivered package. This does not apply to items that were disclosed as backordered or shipping separately at the time of purchase.
+
+2.4 Quality Issues: The item functions or appears substantially below reasonable expectations based on the product listing, description, and price point. Quality disputes must be filed within fourteen (14) days of delivery, a shorter window than the standard 30 days, because quality degradation becomes harder to attribute over time.
+
+Section 3: Evidence Requirements
+
+3.1 All disputes require the customer to provide the order confirmation number and the email address associated with the account.
+
+3.2 For damaged item disputes, the customer must submit photographic evidence within forty-eight (48) hours of filing the dispute. Photos must clearly show the damage, the item in question, and if possible, the shipping packaging. A minimum of two (2) and a maximum of ten (10) photos may be submitted. Accepted formats are JPEG, PNG, and HEIC. Each image must not exceed 10 MB.
+
+3.3 For incorrect item disputes, the customer must provide a photo of the item received alongside the order confirmation showing the item that was expected. If the item has a visible SKU, UPC, or model number label, a photo of that label is strongly recommended.
+
+3.4 For missing item disputes, no photographic evidence is required from the customer. However, the customer must confirm whether the package appeared to have been opened or resealed upon delivery.
+
+3.5 For quality issues, the customer must describe the defect in writing (minimum 50 characters) and provide at least one (1) photograph demonstrating the issue.
+
+3.6 Failure to provide the required evidence within the specified timeframe will result in automatic closure of the dispute. The customer may refile one (1) time with proper evidence, provided they are still within the original 30-day dispute window.
+
+Section 4: Investigation Process
+
+4.1 Upon receipt of a properly filed dispute with all required evidence, the investigation team will acknowledge the dispute within one (1) business day via email.
+
+4.2 Standard investigation timelines are five (5) to ten (10) business days. Complex cases involving third-party sellers or international shipments may require up to fifteen (15) business days.
+
+4.3 During the investigation, the team will review order records, warehouse fulfillment logs, carrier tracking data, product photos from the listing, and any evidence submitted by the customer. For incorrect item disputes, the team will cross-reference the shipped item's warehouse pick-and-pack records.
+
+4.4 The customer will receive a status update if the investigation exceeds seven (7) business days. Customers may request a status update at any time, but the investigation timeline will not be shortened as a result.
+
+4.5 If additional information is needed from the customer during the investigation, the team will send a request via email. The customer has seventy-two (72) hours to respond. Failure to respond will result in the dispute being resolved based on available evidence.
+
+Section 5: Resolution Options
+
+5.1 Replacement: A new unit of the same item will be shipped at no charge. If the item is out of stock, the customer may choose to wait for restocking (estimated date will be provided) or select an alternative resolution. Replacement shipping uses standard delivery unless the original order was expedited.
+
+5.2 Full Refund: The complete purchase price of the disputed item, including applicable taxes and the proportional shipping cost, will be returned to the original payment method. Refunds are processed within three (3) to five (5) business days and may take an additional five (5) to ten (10) business days to appear on the customer's statement depending on the financial institution.
+
+5.3 Store Credit: The customer may opt to receive 110% of the item value as store credit in lieu of a refund. Store credit is issued immediately and expires twelve (12) months from the date of issuance. Store credit is non-transferable and cannot be redeemed for cash.
+
+5.4 Partial Refund: For items with minor damage or quality issues that do not render the item unusable, a partial refund of 15% to 50% of the item price may be offered. The customer retains the item. The exact percentage is determined by the severity assessment conducted during the investigation.
+
+5.5 The resolution team determines the appropriate resolution based on the dispute type, evidence provided, item value, and customer history. Customers may request a specific resolution, but the final determination rests with the resolution team.
+
+Section 6: Damaged Item Procedures
+
+6.1 For damaged items valued at or below fifty dollars ($50.00), the customer is not required to return the item. The customer may keep, donate, or dispose of the item at their discretion. A replacement or refund will be issued without requiring a return shipment.
+
+6.2 For damaged items valued above fifty dollars ($50.00), the customer must return the item to receive a replacement or full refund. A prepaid return shipping label will be provided at no cost to the customer. The return must be initiated within fourteen (14) calendar days of the resolution decision.
+
+6.3 If a damaged item valued above $50.00 is hazardous, oversized (exceeding 70 lbs or 130 inches in combined length and girth), or otherwise impractical to return, the resolution team may waive the return requirement on a case-by-case basis.
+
+6.4 Customers must not attempt to repair damaged items before the investigation is complete, as this may void eligibility for a full replacement or refund.
+
+Section 7: Incorrect Item Procedures
+
+7.1 All incorrect item disputes require the return of the incorrectly received item. A prepaid return shipping label will be provided via email within two (2) business days of the resolution decision.
+
+7.2 The customer must ship the incorrect item within fourteen (14) calendar days of receiving the prepaid label. Failure to return the item within this timeframe may result in the customer being charged for the incorrect item at its listed retail price.
+
+7.3 The correct item will be shipped upon confirmation that the return has been tendered to the carrier. If the correct item is out of stock, a full refund will be processed automatically.
+
+7.4 If the customer has already opened, used, or partially consumed the incorrect item (e.g., food or personal care products), the return requirement is waived, but the customer must still provide photographic evidence.
+
+Section 8: Missing Item Procedures
+
+8.1 For missing item disputes, the investigation team will conduct warehouse verification. This includes reviewing pick-and-pack records, package weight logs, and surveillance footage where available. Warehouse verification typically requires three (3) to five (5) business days.
+
+8.2 If warehouse records confirm the item was included in the shipment, the dispute may be reclassified as a carrier damage or theft claim. In such cases, a replacement or refund will still be issued to the customer, and the platform will pursue a claim with the carrier separately.
+
+8.3 If warehouse records are inconclusive, the dispute will be resolved in the customer's favor, provided the customer's dispute history does not indicate a pattern of missing item claims (see Section 12).
+
+8.4 For orders containing three (3) or more items where only one item is reported missing, the investigation will include a weight comparison between the expected and actual package weight at the time of carrier pickup.
+
+Section 9: Chargeback Prevention and Double-Refund Prevention
+
+9.1 If a customer files a chargeback with their financial institution while a dispute is active on the platform, the platform dispute will be immediately suspended. The customer will be notified that pursuing both a chargeback and a platform dispute simultaneously is not permitted.
+
+9.2 If a refund has already been issued through the platform and a chargeback is subsequently filed for the same transaction, the platform reserves the right to debit the refund amount from the customer's store credit balance or charge the original payment method.
+
+9.3 Customers who receive a double refund (platform refund plus chargeback reversal) and fail to return the excess amount within thirty (30) days will have their account placed in a restricted status until the balance is resolved.
+
+9.4 The platform will provide compelling evidence to the payment processor in response to chargebacks for transactions where a platform resolution has already been provided.
+
+Section 10: Dispute Escalation
+
+10.1 If a customer is dissatisfied with the initial dispute resolution, they may request escalation to the senior resolution team within seven (7) calendar days of the resolution decision.
+
+10.2 The senior resolution team will re-examine the dispute within five (5) business days. Their decision is final and binding.
+
+10.3 Escalation requests must include a written explanation of why the customer believes the original resolution was inadequate. Requests that simply restate the original dispute without new information or reasoning may be declined.
+
+10.4 The senior resolution team has authority to override standard policy limits, including issuing refunds above the item value (up to 150% in extraordinary circumstances) or waiving return requirements regardless of item value.
+
+Section 11: Merchant and Customer Responsibilities
+
+11.1 The platform is responsible for ensuring that first-party items are accurately described, properly packaged, and shipped with appropriate carrier services.
+
+11.2 The customer is responsible for providing accurate shipping information, inspecting deliveries promptly, filing disputes within the required timelines, and cooperating with evidence requests.
+
+11.3 For third-party seller items, the seller bears primary responsibility for product accuracy and quality. The platform acts as a mediator and guarantor under the terms of the Marketplace Seller Policy.
+
+11.4 Customers must not misrepresent the condition of received items, fabricate evidence, or file disputes for items that were accurately described and delivered in satisfactory condition.
+
+Section 12: Third-Party Damage Claims
+
+12.1 If an item is damaged by a third party after delivery (e.g., by a building mailroom, a neighbor, or a porch pirate), the dispute is not eligible for resolution under this policy unless the customer purchased Delivery Protection at checkout ($2.99 for orders under $100, $5.99 for orders $100 to $500, and $9.99 for orders over $500).
+
+12.2 Customers with Delivery Protection coverage may file a third-party damage claim within seventy-two (72) hours of the delivery confirmation. Coverage provides a full replacement or refund up to the item value, capped at $2,000 per claim and $5,000 per account per calendar year.
+
+Section 13: Multiple Dispute History and Abuse Prevention
+
+13.1 The platform monitors dispute frequency on a per-account basis. Accounts that file more than three (3) disputes within a rolling ninety (90) day period will be flagged for review.
+
+13.2 Flagged accounts will have subsequent disputes reviewed by the senior resolution team rather than the standard team, which may result in longer investigation timelines of up to fifteen (15) business days.
+
+13.3 Accounts that file more than six (6) disputes within a rolling twelve (12) month period, or whose dispute rate exceeds 25% of total orders, may be subject to account restrictions including loss of instant resolution eligibility, mandatory return requirements regardless of item value, and in severe cases, account suspension.
+
+13.4 Fraudulent disputes, including the submission of fabricated evidence, false claims, or organized abuse schemes, will result in immediate account suspension, forfeiture of any pending refunds or store credits, and may be referred to law enforcement where applicable.
+
+13.5 Customers whose accounts are restricted or suspended under this section may appeal through the process outlined in the Fraud and Chargeback Policy.
+
+This policy is subject to periodic review and may be updated without prior notice. The version in effect at the time a dispute is filed will govern that dispute's resolution. For questions regarding this policy, contact the customer support team at support@platform.com or via live chat.

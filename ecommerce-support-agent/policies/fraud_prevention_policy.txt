@@ -1,0 +1,157 @@
+POLICY DOCUMENT: Fraud Prevention and Chargeback Policy
+Effective Date: January 1, 2025
+Last Updated: January 1, 2025
+
+This document establishes the platform's Fraud Prevention and Chargeback Policy, defining the procedures used to detect, prevent, and respond to fraudulent activity, unauthorized transactions, chargeback disputes, and account abuse. All employees involved in fraud detection, order review, customer service, and financial operations must adhere to this policy.
+
+Section 1: Account Verification Requirements
+
+1.1 All customer accounts require email verification at the time of registration. A verification link is sent to the provided email address and must be confirmed within seventy-two (72) hours. Accounts that are not verified within this window are automatically deactivated.
+
+1.2 Phone number verification via SMS or voice call is required for the following actions: placing an order with a total value exceeding five hundred dollars ($500.00), adding a new payment method, changing the account email address or password, and requesting a refund to a payment method different from the original.
+
+1.3 For orders exceeding two thousand dollars ($2,000.00), enhanced identity verification may be required, which includes providing a government-issued photo ID and a selfie for facial comparison. This verification is processed by a certified third-party identity verification provider and completed within one (1) to four (4) hours during business hours.
+
+1.4 Business accounts (B2B) require additional verification including business registration documents, tax identification number, and authorization of the purchasing agent. Business account verification is completed within two (2) business days.
+
+1.5 Guest checkout is permitted for orders under $200.00 only. Orders above this threshold require account creation and at minimum email verification before the order is processed.
+
+Section 2: Suspicious Activity Indicators
+
+2.1 The platform's automated fraud detection system continuously evaluates transactions against the following risk indicators. No single indicator constitutes proof of fraud, but combinations of indicators trigger additional review.
+
+2.2 Address Indicators: Three or more shipping addresses added within twenty-four hours, shipping to known freight forwarders or reshipping services, and billing-to-shipping distance exceeding 500 miles without prior order history.
+
+2.3 Velocity Indicators: More than three (3) orders within one (1) hour, more than five (5) payment methods added within thirty (30) days, three or more failed payment attempts within fifteen minutes, or rapid successive orders for the same high-value item.
+
+2.4 Payment Indicators: AVS mismatch, CVV failure, use of prepaid or virtual cards for orders exceeding $300.00, or multiple payment methods shipping to the same address.
+
+2.5 Behavioral Indicators: Account creation immediately followed by a high-value purchase (within thirty minutes), access from VPN/proxy/Tor exit nodes, device fingerprint matching flagged accounts, or proceeding directly to checkout without browsing.
+
+2.6 Transactions flagged by the automated system are placed in a review queue. Orders under two hundred dollars ($200.00) are held for a maximum of two (2) hours. Orders between $200.00 and $1,000.00 are held for up to four (4) hours. Orders exceeding $1,000.00 may be held for up to twenty-four (24) hours. If the review is not completed within the hold period, the order is released for processing unless a manual hold is applied by a fraud analyst.
+
+Section 3: Return Fraud Patterns
+
+3.1 Wardrobing: Purchasing an item, using it briefly (e.g., wearing to an event), and returning it as unused. Monitored indicators include returns of formal items within two (2) to five (5) days, items with signs of use (residue, stains, pet hair), and repeated purchase-and-return patterns in the same category.
+
+3.2 Receipt Fraud: Returning items using fabricated or stolen receipts. Mitigated through digital receipt verification tied to order records. Physical receipts are not accepted.
+
+3.3 Price Tag Switching: Returning a lower-value item in higher-value packaging. Addressed through weight verification (5% tolerance) and visual inspection at the returns center.
+
+3.4 Empty Box Fraud: Returning empty or substituted packages. Addressed through pre-opening weight verification, photographic unboxing documentation, and serial number verification for electronics.
+
+3.5 When return fraud is suspected, the return is placed on hold and referred to the fraud investigation team. The customer is notified that the return is under review. The investigation is completed within five (5) business days, during which the refund is not processed.
+
+Section 4: Account Suspension Criteria
+
+4.1 An account is flagged for review upon accumulating three (3) or more fraud indicators within a rolling six (6) month period. Indicators include: disputes for confirmed-delivered items, fabricated evidence, return fraud per Section 3, simultaneous chargebacks and platform refunds, and use of stolen payment credentials.
+
+4.2 At three (3) fraud flags, the account enters Restricted status: manual review on all orders, no express shipping, refunds only after return inspection, and a $500.00 maximum order cap.
+
+4.3 Upon accumulation of five (5) fraud flags within a twelve (12) month period, the account is suspended. Suspended accounts cannot place orders, receive refunds for pending claims, or access account features. Pending store credit balances are frozen.
+
+4.4 Accounts involved in organized fraud rings, identity theft, or other criminal activity are immediately and permanently terminated without the graduated flag system. Such cases are referred to law enforcement.
+
+Section 5: Chargeback Process
+
+5.1 When the platform receives a chargeback notification from a payment processor, the affected order is flagged and the assigned fraud analyst is notified within three (3) business days of receipt.
+
+5.2 The fraud team must compile and submit compelling evidence to the payment processor within ten (10) business days. Evidence may include delivery confirmation, customer correspondence, return policy disclosure records, AVS/CVV match data, device fingerprint logs, and prior refund records.
+
+5.3 The customer is notified via email that a chargeback has been received and that the platform is responding. The notification does not disclose the specific evidence being submitted.
+
+5.4 Chargeback outcomes are determined by the payment processor or issuing bank, typically within thirty (30) to forty-five (45) calendar days. The platform accepts the processor's determination as final, though a second representment may be filed within ten (10) days if new evidence becomes available.
+
+5.5 Regardless of the chargeback outcome, the chargeback event is recorded on the customer's account and counts toward the fraud flag accumulation described in Section 4.
+
+Section 6: Friendly Fraud vs True Fraud Distinction
+
+6.1 True fraud occurs when an unauthorized third party uses stolen payment credentials without the account holder's knowledge. The platform cooperates fully with the cardholder and issuing bank, cancels the fraudulent order, and does not penalize the legitimate account holder.
+
+6.2 Friendly fraud (first-party fraud) occurs when the legitimate cardholder makes a purchase and then disputes the charge, falsely claiming the transaction was unauthorized or the item not received. Friendly fraud is treated as a policy violation subject to the penalties in Section 4.
+
+6.3 The fraud team distinguishes between true and friendly fraud using device fingerprint comparison, delivery confirmation to the account holder's known address, customer communication records, and login session data.
+
+6.4 If a chargeback is determined to be friendly fraud, the platform will represent the charge with full evidence and the account will be flagged per Section 4.
+
+Section 7: Chargeback Fees
+
+7.1 The platform incurs a fee of twenty-five dollars ($25.00) from the payment processor for each chargeback filed, regardless of the outcome.
+
+7.2 For chargebacks determined to be friendly fraud (the customer filed a false or unjustified dispute), the $25.00 chargeback fee will be applied to the customer's account as a balance due. This balance must be paid before the account can be used for future purchases.
+
+7.3 For chargebacks resulting from true fraud (unauthorized use of the customer's payment method), no fee is applied to the customer's account.
+
+7.4 For marketplace transactions, if the chargeback is related to a seller error (wrong item shipped, item not shipped, or counterfeit item), the $25.00 chargeback fee is charged to the seller's account in addition to the transaction amount.
+
+7.5 If the platform's chargeback rate across all transactions exceeds 0.65% in any given month, enhanced fraud prevention measures will be automatically activated, including mandatory 3D Secure for all transactions and reduced manual review hold times.
+
+Section 8: Prevention Measures
+
+8.1 Address Verification System (AVS): All card-not-present transactions are processed with AVS verification. Full AVS mismatches are automatically declined. Partial mismatches are flagged for review on orders exceeding $100.00.
+
+8.2 Card Verification Value (CVV): CVV is required for all transactions. The platform does not store CVV data in compliance with PCI DSS. Incorrect CVV results in automatic decline.
+
+8.3 3D Secure (3DS): Required for all orders exceeding $250.00, all first-time orders from new accounts, orders shipping to a new address, and all international transactions. The platform supports 3DS 1.0 and 2.0, preferring the 2.0 frictionless flow.
+
+8.4 Device Fingerprinting: The platform collects a device fingerprint for every session (browser, OS, screen resolution, timezone, language) and compares it against known fraud profiles to link related accounts.
+
+8.5 Machine Learning Risk Scoring: Every transaction receives a real-time risk score from 0 to 100. Scores below 30 are auto-approved, 30 to 70 are queued for review, and above 70 are auto-declined with a notification to contact support.
+
+Section 9: Customer Communication During Investigation
+
+9.1 When an order is held for fraud review, the customer receives an email notification within thirty (30) minutes stating that the order is being verified for security purposes. The communication does not use the word "fraud" and instead refers to "order verification" or "security review."
+
+9.2 If additional information is needed from the customer (e.g., identity verification for high-value orders), a specific request is sent with clear instructions. The customer has forty-eight (48) hours to respond. If no response is received, the order is cancelled and the payment authorization is voided.
+
+9.3 If an order is declined due to fraud indicators, the customer is informed that the order could not be processed and is advised to contact customer support for assistance. The specific fraud indicators that triggered the decline are not disclosed to prevent gaming of the detection system.
+
+9.4 All communications related to fraud investigations are documented in the customer's account record and retained for a minimum of seven (7) years in accordance with financial record-keeping requirements.
+
+Section 10: Appeal Process for Suspended Accounts
+
+10.1 Customers whose accounts have been suspended may submit an appeal within thirty (30) calendar days of the suspension notification. Appeals submitted after this window are not considered.
+
+10.2 Appeals must be submitted in writing to account-appeals@platform.com, including the customer's full name, account email, a detailed explanation, and supporting documentation.
+
+10.3 Appeals are reviewed by the senior fraud team, independent from the original decision-makers, within ten (10) business days.
+
+10.4 Outcomes include: full reinstatement (flags cleared), conditional reinstatement (Restricted status for ninety days), or denial. The decision is communicated in writing.
+
+10.5 Each account is entitled to one (1) appeal per suspension event. If the appeal is denied, the suspension stands and the customer may create a new account only after twelve (12) months, subject to enhanced verification.
+
+Section 11: Refund vs Chargeback Conflict Resolution
+
+11.1 If a customer files a chargeback for a transaction that has already been refunded through the platform, the platform will submit evidence of the prior refund to the payment processor and request that the chargeback be reversed.
+
+11.2 If the chargeback is upheld despite the prior refund, resulting in a double credit to the customer, the platform will notify the customer of the overpayment and request return of the excess funds within fifteen (15) calendar days.
+
+11.3 If the customer does not return the excess funds within the specified period, the amount will be deducted from any existing store credit balance. If insufficient store credit exists, the amount will be recorded as a balance due on the account, and the account will be placed in Restricted status until the balance is resolved.
+
+11.4 Customers are strongly encouraged to use the platform's dispute resolution process before initiating a chargeback. The platform's internal resolution process is typically faster (five to ten business days versus thirty to forty-five days for chargebacks) and avoids the $25.00 fee and account impact associated with chargebacks.
+
+Section 12: Fraud Team Escalation Process
+
+12.1 Front-line customer service agents who identify potential fraud indicators during a customer interaction must escalate the case to the fraud team using the internal Fraud Referral Form. The referral must include the customer's account details, the order number, and a description of the observed indicators.
+
+12.2 The fraud team triages referrals within four (4) hours during business hours (Monday through Friday, 8:00 AM to 8:00 PM Eastern Time) and within eight (8) hours outside business hours.
+
+12.3 Urgent cases involving active identity theft, high-value orders exceeding $5,000.00, or suspected organized fraud are escalated to the Fraud Manager immediately via direct notification. These cases are investigated within two (2) hours.
+
+12.4 The fraud team provides a disposition to the referring agent within twenty-four (24) hours for standard cases. Dispositions include: cleared (no fraud detected, proceed with order), flagged (fraud indicators present but insufficient for action, monitor account), and confirmed (fraud confirmed, take specified action per Section 4).
+
+Section 13: Identity Theft Protections and Procedures
+
+13.1 If a customer reports that their account has been compromised or that orders were placed without their authorization, the account is immediately locked to prevent further transactions.
+
+13.2 The customer is required to verify their identity through the enhanced verification process described in Section 1.3. Upon successful verification, the customer regains access to the account.
+
+13.3 All orders placed during the suspected compromise period are reviewed. Unauthorized orders that have not shipped are cancelled immediately. Unauthorized orders that have shipped are flagged for intercept with the carrier where possible.
+
+13.4 Unauthorized charges are refunded in full within five (5) business days of the identity theft confirmation. The customer is not responsible for any charges resulting from unauthorized account access.
+
+13.5 The compromised account's password is reset, all active sessions are terminated, and all saved payment methods are removed. Two-factor authentication is automatically enabled and cannot be disabled for six (6) months following an identity theft event.
+
+13.6 The platform maintains a dedicated identity theft hotline at 1-800-555-0199, available 24/7. Identity theft cases receive a dedicated case manager. At the customer's request, the platform will provide documentation suitable for filing a police report or an identity theft report with the FTC or equivalent authority.
+
+This policy is enforced in conjunction with the platform's Terms of Service and Privacy Policy. Violations of this policy may result in account restrictions, suspension, or termination, and may be referred to law enforcement where warranted. For questions or to report suspected fraud, contact the fraud prevention team at fraud@platform.com or call the dedicated hotline listed above.

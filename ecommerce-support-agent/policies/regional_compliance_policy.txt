@@ -1,0 +1,153 @@
+POLICY DOCUMENT: Regional Compliance Policy
+Effective Date: January 1, 2025
+Last Updated: January 1, 2025
+
+This document outlines regional variations in consumer protection law, tax treatment, privacy requirements, and operational practices that apply to the platform's global operations. Where local law provides greater consumer protections than platform policy, the local law prevails. Customer service representatives must apply these regional differences based on the customer's shipping address or account region.
+
+Section 1: European Union Consumer Rights
+
+1.1 Under EU Directive 2011/83/EU on Consumer Rights, all consumers in EU member states are entitled to a fourteen (14) calendar day cooling-off period for online purchases. This period begins on the day the consumer receives the goods and requires no justification for withdrawal.
+
+1.2 During the cooling-off period, the consumer may return any item for a full refund of the purchase price, including the cost of standard outbound shipping. The consumer bears only the direct cost of return shipping unless the platform has agreed to cover it or failed to inform the consumer that they must bear the return cost.
+
+1.3 Restocking fees are prohibited under EU consumer law. No deduction may be made from the refund for any reason other than a diminished value of the goods resulting from handling beyond what is necessary to establish the nature, characteristics, and functioning of the item.
+
+1.4 Under EU Directive 1999/44/EC (as amended by Directive 2019/771), all goods sold to EU consumers carry a mandatory minimum warranty of two (2) years from the date of delivery. During the first year, any defect is presumed to have existed at the time of delivery, and the burden of proof rests with the seller. After the first year, the consumer may need to demonstrate the defect was present at the time of delivery.
+
+1.5 EU consumers are entitled to a repair or replacement as a first remedy. A refund may be requested only if repair or replacement is impossible, disproportionate, not completed within a reasonable time, or causes significant inconvenience.
+
+1.6 For EU orders, the platform must provide a pre-contractual withdrawal form and clearly inform the consumer of the cooling-off period. Failure to provide this information extends the withdrawal period to twelve (12) months and fourteen (14) days from delivery.
+
+Section 2: United Kingdom Post-Brexit Consumer Rights
+
+2.1 The UK Consumer Rights Act 2015 governs all sales to customers in England, Wales, Scotland, and Northern Ireland. Under this Act, goods must be of satisfactory quality, fit for purpose, and as described.
+
+2.2 Customers in the UK have a short-term right to reject goods within thirty (30) calendar days of delivery. During this period, the customer may return the item for a full refund if it does not meet the statutory standards of satisfactory quality, fitness for purpose, or accurate description.
+
+2.3 After the 30-day short-term rejection period and up to six (6) months from delivery, if a fault is discovered, the burden of proof is reversed: it is presumed the fault was present at the time of delivery unless the seller can demonstrate otherwise. The customer is entitled to one opportunity for repair or replacement before a refund can be requested.
+
+2.4 From six (6) months to six (6) years after delivery (five years in Scotland), the customer may still claim for faulty goods, but the burden of proof shifts to the customer to demonstrate the fault was present at the time of delivery.
+
+2.5 UK regulations mirror the EU cooling-off period: consumers have fourteen (14) calendar days to withdraw from an online purchase without giving a reason. This right exists under the Consumer Contracts (Information, Cancellation and Additional Charges) Regulations 2013, which remain in force post-Brexit.
+
+2.6 Restocking fees are not permitted for UK returns made within the statutory cooling-off period. The platform may deduct value only if the customer has handled the goods beyond what is necessary to examine them as they would in a physical store.
+
+Section 3: United States State-Specific Rules
+
+3.1 There is no federal cooling-off period for standard online purchases in the United States. The platform's standard return policy applies unless superseded by state law.
+
+3.2 California: The California cooling-off period (Civil Code Section 1689.5-1689.14) applies only to door-to-door sales and certain off-premises transactions exceeding $25.00. It does not apply to online purchases. However, California law requires that all return policies be clearly and conspicuously posted, and if no policy is posted, the customer is entitled to a full refund within thirty (30) days of purchase.
+
+3.3 New York: New York General Business Law Section 218-a requires that if a store charges restocking fees, the policy must be clearly disclosed at the point of sale. Restocking fees in New York may not exceed the actual cost of restocking or a reasonable percentage, typically not exceeding 15% of the item price. The platform's standard restocking fee of 15% complies with this requirement.
+
+3.4 Massachusetts: Massachusetts regulations require that refunds for returned goods be processed within twenty (20) business days. The platform's standard five (5) to ten (10) business day processing time satisfies this requirement.
+
+3.5 Florida, Texas, and Illinois have no specific state laws overriding the platform's standard return policies for online purchases. The platform's standard policies apply in full.
+
+3.6 For all US transactions, the platform complies with the Federal Trade Commission's Mail, Internet, or Telephone Order Merchandise Rule, which requires shipment within the time promised or within thirty (30) days if no specific timeframe is stated.
+
+Section 4: Australian Consumer Law
+
+4.1 Under the Australian Consumer Law (Schedule 2 of the Competition and Consumer Act 2010), goods sold to Australian consumers carry automatic consumer guarantees that cannot be excluded, restricted, or modified by contract.
+
+4.2 Consumer guarantees require that goods must be of acceptable quality, fit for any disclosed purpose, match their description, match any sample or demonstration model, and be delivered within a reasonable time.
+
+4.3 For major failures (the product is unsafe, substantially unfit for its normal purpose, significantly different from its description, or the consumer would not have purchased it had they known of the defect), there is no time limit for claiming a remedy. The consumer may choose a refund or replacement for a major failure.
+
+4.4 For minor failures, the seller may choose whether to offer a repair, replacement, or refund, but the remedy must be provided within a reasonable time. If a repair is chosen and not completed within a reasonable time, the consumer may request a replacement or refund.
+
+4.5 The platform may not require Australian consumers to return goods at their own expense if the goods fail to meet a consumer guarantee, unless the goods can be returned by standard post. For large, heavy, or installed items, the platform bears the cost of return or collection.
+
+4.6 Australian consumers are entitled to a refund for change-of-mind returns only where the platform's voluntary return policy permits it. Consumer guarantees do not cover change of mind, but the platform extends its standard thirty (30) day return policy to Australian customers as a voluntary measure.
+
+Section 5: Canadian Consumer Protection
+
+5.1 Consumer protection in Canada is governed at the provincial level. The platform complies with the applicable laws of each province, including Ontario's Consumer Protection Act, Quebec's Consumer Protection Act, British Columbia's Business Practices and Consumer Protection Act, and Alberta's Consumer Protection Act.
+
+5.2 Quebec law requires that all product descriptions, terms of sale, warranties, and customer communications be available in French. The platform provides French-language support for all Quebec-destined transactions.
+
+5.3 All Canadian provinces require that express warranties must be honored as stated. Implied warranties of merchantability and fitness for purpose apply across all provinces and cannot be disclaimed for consumer transactions. Provincial cooling-off periods (ten days in Ontario and British Columbia for certain direct agreements) generally apply to in-person sales rather than standard online purchases.
+
+Section 6: Cross-Border Shipping and Returns
+
+6.1 For cross-border returns, the customer is responsible for return shipping costs unless the return is due to a platform or seller error (wrong item, defective item, or item not as described). In such cases, the platform will provide a prepaid return label or reimburse documented return shipping costs up to $30.00.
+
+6.2 Cross-border returns must comply with the export and import regulations of both the originating and destination countries. The customer is responsible for ensuring that returned goods do not violate any export control, sanctions, or customs regulations.
+
+6.3 Refunds for cross-border transactions will be issued in the original currency of payment. Any difference due to exchange rate fluctuation between the purchase date and refund date is borne by the customer.
+
+6.4 The platform does not accept cross-border returns for items in restricted categories including hazardous materials, lithium batteries, perishables, and items subject to import quotas. For such items, a refund or credit will be issued without requiring a return.
+
+6.5 Estimated delivery times for cross-border shipments range from seven (7) to twenty-one (21) business days. The return window for cross-border orders begins on the actual delivery date as confirmed by the carrier, not the estimated delivery date.
+
+Section 7: VAT, GST, and Tax Handling
+
+7.1 European Union: VAT is included in displayed prices for all EU-destined transactions, with rates ranging from 0% to 27% depending on member state and product category. The platform remits VAT via the One-Stop Shop (OSS) scheme.
+
+7.2 United Kingdom: UK VAT at 20% is included in displayed prices. For shipments from outside the UK valued at or below 135 GBP, the platform collects VAT at the point of sale. For shipments above 135 GBP, VAT and duties are collected by the carrier upon delivery.
+
+7.3 Australia: GST at 10% is included in displayed prices for goods valued at or below AUD 1,000. For supplies exceeding AUD 1,000, GST is assessed at the border by Australian customs.
+
+7.4 Canada: Federal GST (5%) applies nationwide, plus provincial sales taxes (PST/HST) ranging from 0% to 10%. The platform collects the appropriate combined rate based on the shipping province.
+
+7.5 United States: Sales tax is collected based on the shipping destination in states where marketplace facilitator laws require collection. Rates vary by state, county, and municipality.
+
+7.6 Refunds include the applicable tax amount, processed simultaneously with the product refund to the original payment method.
+
+Section 8: Currency Conversion Policies
+
+8.1 Prices are displayed in the local currency of the customer's selected marketplace region. Customers purchasing from a different regional marketplace will see prices converted at the platform's daily exchange rate, which includes a currency conversion markup of 2.5% above the mid-market rate.
+
+8.2 The exchange rate is locked at the time of order confirmation. Subsequent fluctuations do not affect the charged amount.
+
+8.3 Refunds are processed at the exchange rate in effect at the time of the original purchase, ensuring the customer receives the exact amount originally charged in their local currency, subject to any independent conversion fees applied by the customer's bank.
+
+Section 9: Data Privacy by Region
+
+9.1 European Union and United Kingdom: The platform complies fully with the General Data Protection Regulation (GDPR) and the UK GDPR. Customers have the right to access, rectify, erase, restrict processing, and port their personal data. Data processing for order fulfillment is based on contractual necessity. Marketing communications require explicit opt-in consent. Cookie consent is obtained via a compliant consent management platform.
+
+9.2 California: Under the California Consumer Privacy Act (CCPA) and its amendment the California Privacy Rights Act (CPRA), California residents have the right to know what personal information is collected, request deletion, opt out of the sale or sharing of personal information, and not be discriminated against for exercising their rights. The platform honors all CCPA/CPRA requests within forty-five (45) calendar days.
+
+9.3 Canada: The platform complies with the Personal Information Protection and Electronic Documents Act (PIPEDA) and applicable provincial privacy legislation. Personal information is collected only for identified purposes, and consent is obtained for collection, use, and disclosure.
+
+9.4 Australia: The platform complies with the Australian Privacy Act 1988 and the Australian Privacy Principles (APPs). Customers may request access to and correction of their personal information.
+
+Section 10: Language Requirements for Communications
+
+10.1 All transactional communications (order confirmations, shipping notifications, dispute correspondence, and policy disclosures) must be provided in the official language of the customer's marketplace region.
+
+10.2 For multilingual regions, the following rules apply: Canada (English and French, with French mandatory for Quebec customers), Belgium (Dutch, French, or German based on customer preference), Switzerland (German, French, Italian, or English based on customer preference).
+
+10.3 Customer service interactions will be conducted in the customer's preferred language where support staff are available. If support in the requested language is unavailable, service will default to English with an offer to provide written follow-up in the requested language within twenty-four (24) hours.
+
+Section 11: Regional Holiday Return Extensions
+
+11.1 The platform observes the following regional holiday return extensions, during which the standard return window is extended for orders placed during the specified periods.
+
+11.2 United States and Canada: Orders placed between November 1 and December 31 may be returned until January 31 of the following year.
+
+11.3 European Union and United Kingdom: Orders placed between November 15 and December 31 may be returned until January 31 of the following year, or the end of the standard return window, whichever is later.
+
+11.4 Australia: Orders placed between November 1 and December 25 may be returned until February 14 of the following year, accounting for the Southern Hemisphere summer holiday period.
+
+11.5 Holiday return extensions apply in addition to, not in replacement of, any statutory return rights. If the statutory right provides a longer period, the statutory period prevails.
+
+Section 12: Right of Withdrawal Exceptions
+
+12.1 The following categories of items are exempt from the right of withdrawal and cooling-off periods under both EU and UK law, and the platform applies these exceptions globally for consistency.
+
+12.2 Sealed hygiene products and personal care items that have been unsealed after delivery, including but not limited to undergarments, swimwear, earrings for pierced ears, cosmetics, and skincare products, are non-returnable once the hygiene seal is broken.
+
+12.3 Perishable goods or goods that deteriorate rapidly, including food items, flowers, and temperature-sensitive products, are non-returnable.
+
+12.4 Custom-made or personalized items, including engraved products, monogrammed items, custom-fitted goods, and made-to-order items, are non-returnable unless defective.
+
+12.5 Sealed audio recordings, video recordings, and computer software that have been unsealed after delivery are non-returnable.
+
+12.6 Newspapers, periodicals, and magazines, other than subscription contracts, are non-returnable.
+
+12.7 Items that have been inseparably mixed with other items after delivery are non-returnable.
+
+12.8 These exceptions apply only to the voluntary right of withdrawal. They do not affect the customer's statutory rights regarding defective or not-as-described goods, which remain fully enforceable regardless of product category.
+
+This policy is subject to change as regulations evolve. Updates will be incorporated within sixty (60) days of relevant legislative changes. Contact compliance@platform.com for questions.

@@ -1,0 +1,153 @@
+POLICY DOCUMENT: Marketplace Seller Policy
+Effective Date: January 1, 2025
+Last Updated: January 1, 2025
+
+This document establishes the comprehensive Marketplace Seller Policy governing all third-party sellers operating on the platform. It defines the obligations, standards, protections, and enforcement mechanisms that apply to marketplace transactions as distinct from first-party sales. All customer service representatives, sellers, and buyers are bound by the terms of this policy for any transaction involving a marketplace seller.
+
+Section 1: Seller vs First-Party Fulfillment Differences
+
+1.1 First-party items are those sold and fulfilled directly by the platform. These items are stored in platform warehouses, packed by platform staff, and shipped using platform-contracted carriers. First-party items are covered by the platform's standard return, warranty, and dispute policies without limitation.
+
+1.2 Marketplace seller items are those listed, sold, and fulfilled by independent third-party sellers. These items are stored, packed, and shipped by the seller or the seller's designated fulfillment provider. Marketplace items are subject to the seller's own policies where they meet or exceed platform minimums.
+
+1.3 Customers can identify marketplace items by the "Sold by [Seller Name]" designation on the product listing page and in the order confirmation email. If no such designation is present, the item is a first-party item.
+
+1.4 Some marketplace sellers participate in the Platform Fulfilled program, where the seller's inventory is stored in and shipped from platform warehouses. These items still carry seller-specific return policies but benefit from platform shipping speeds and packaging standards.
+
+Section 2: Seller Return Windows
+
+2.1 Marketplace sellers set their own return windows, subject to a platform-mandated minimum of fourteen (14) calendar days from the date of delivery. Sellers may offer return windows of up to ninety (90) days at their discretion.
+
+2.2 The applicable return window for a marketplace item is displayed on the product listing page under "Return Policy" and is included in the order confirmation email. If a seller fails to display a return window, the platform default of thirty (30) calendar days applies automatically.
+
+2.3 Sellers may not reduce their return window after a customer has placed an order. Any return window displayed at the time of purchase is binding for that transaction, even if the seller subsequently updates their policy.
+
+2.4 During the annual Holiday Return Extension period (orders placed between November 15 and December 31), all marketplace seller return windows are automatically extended to January 31 of the following year, or the seller's stated return window, whichever is later.
+
+2.5 Sellers who offer return windows shorter than twenty-one (21) days will receive a "Limited Returns" badge on their listings, which may negatively impact listing visibility in search results.
+
+Section 3: Seller Quality Guarantees and Platform Guarantee
+
+3.1 All marketplace sellers must ensure that their products match the descriptions, images, and specifications provided in their listings. Products must be authentic, safe, and compliant with all applicable laws and regulations.
+
+3.2 The platform provides a Buyer Protection Guarantee for all marketplace transactions. If a seller fails to resolve a valid customer complaint, the platform will intervene and may issue a refund or replacement directly to the customer, up to a maximum of five hundred dollars ($500.00) per transaction.
+
+3.3 The Buyer Protection Guarantee covers: items not received, items significantly not as described, damaged items where the seller refuses resolution, and counterfeit items. It does not cover buyer's remorse, minor color or size variations within listed tolerances, or items damaged by the customer after delivery.
+
+3.4 To invoke the Buyer Protection Guarantee, the customer must first attempt to resolve the issue directly with the seller and allow three (3) business days for the seller to respond before requesting platform intervention.
+
+3.5 Claims under the Buyer Protection Guarantee must be filed within forty-five (45) calendar days of the delivery date. The platform will investigate and issue a determination within ten (10) business days of the claim filing.
+
+Section 4: Platform Liability Limits
+
+4.1 The platform's total liability for any single marketplace transaction shall not exceed the purchase price of the item or $500.00, whichever is less.
+
+4.2 The platform is not liable for indirect, incidental, consequential, or punitive damages arising from marketplace transactions, including but not limited to lost profits, property damage caused by defective products, or personal injury.
+
+4.3 For transactions exceeding $500.00, the customer's recourse for amounts above the platform guarantee is directly with the seller. The platform will provide the seller's registered business information upon verified request.
+
+4.4 The platform does not guarantee the availability, accuracy, or completeness of seller-provided product information, though it takes reasonable steps to enforce listing standards.
+
+Section 5: Seller Dispute Resolution
+
+5.1 When a customer initiates a dispute for a marketplace item, the seller is notified immediately via the Seller Dashboard and the registered email address. The seller must respond to the dispute within twenty-four (24) hours with an acknowledgment and within seventy-two (72) hours with a proposed resolution.
+
+5.2 If the seller does not respond within three (3) business days, the platform will automatically intervene and resolve the dispute in the customer's favor using the Buyer Protection Guarantee, subject to the $500.00 limit.
+
+5.3 If the seller proposes a resolution and the customer accepts, the dispute is closed. If the customer rejects the seller's proposed resolution, either party may request platform mediation.
+
+5.4 During platform mediation, a resolution specialist will review all evidence from both parties and issue a binding decision within five (5) business days. Both the seller and the customer agree to accept the mediator's determination as final for the purposes of platform policy.
+
+5.5 Sellers are charged a fifteen dollar ($15.00) dispute processing fee for each dispute that requires platform mediation, regardless of outcome. This fee is waived for sellers with a dispute rate below 1% of total transactions.
+
+Section 6: Seller Shipping Standards
+
+6.1 Marketplace sellers must ship orders within two (2) business days of order confirmation, unless a longer handling time is explicitly stated on the product listing (maximum five business days).
+
+6.2 All shipments must include a valid tracking number from a recognized carrier. Orders shipped without tracking are automatically eligible for refund under the Buyer Protection Guarantee if the customer reports non-receipt.
+
+6.3 Sellers must use packaging sufficient to protect items during transit. If an item arrives damaged and the investigation determines inadequate packaging was the cause, the seller bears full financial responsibility, including reimbursement to the platform if the Buyer Protection Guarantee was invoked.
+
+6.4 Sellers offering free shipping must clearly state the shipping method and estimated delivery timeframe. Sellers may not advertise free shipping and then charge handling fees that exceed $2.00.
+
+6.5 International marketplace sellers shipping to domestic customers must provide customs-inclusive pricing. Customers must not be required to pay unexpected duties or import fees upon delivery.
+
+Section 7: Seller Ratings and Performance Impact
+
+7.1 Sellers are rated on a five-star scale across four dimensions: product accuracy (item matches listing), shipping speed (on-time shipment rate), communication responsiveness, and dispute resolution satisfaction.
+
+7.2 Sellers must maintain a minimum overall rating of 3.5 stars averaged across the trailing ninety (90) days. Sellers falling below this threshold will receive a performance warning and have thirty (30) days to improve.
+
+7.3 Sellers with ratings of 4.5 stars or above and a minimum of one hundred (100) transactions in the trailing twelve (12) months are eligible for "Preferred Seller" status, which provides enhanced listing visibility, reduced commission rates (2% discount), and priority support access.
+
+7.4 Seller ratings are publicly visible on all product listings and the seller's storefront page. Sellers may not incentivize, coerce, or manipulate customer reviews. Violations result in removal of all reviews from the affected period and a formal policy strike.
+
+Section 8: Counterfeit Item Policy
+
+8.1 The sale of counterfeit, replica, or unauthorized items is strictly prohibited. The platform maintains a zero-tolerance policy toward counterfeits.
+
+8.2 When a counterfeit claim is verified, the customer receives an immediate full refund regardless of the return status. The customer is not required to return the counterfeit item.
+
+8.3 Sellers found to have listed counterfeit items will incur a penalty of $250.00 per confirmed counterfeit listing, in addition to the refund cost. The penalty is deducted from the seller's pending balance or charged to their payment method on file.
+
+8.4 A first counterfeit offense results in a formal warning and mandatory completion of the platform's Authenticity Compliance Training. A second offense results in a thirty (30) day account suspension. A third offense results in permanent account termination and forfeiture of any pending balance.
+
+8.5 Brand owners may enroll in the Platform Brand Registry to proactively monitor and report suspected counterfeit listings. Registered brands receive expedited review of counterfeit reports within twenty-four (24) hours.
+
+Section 9: Seller Communication Requirements
+
+9.1 Sellers must respond to all customer messages within twenty-four (24) hours during business days (Monday through Friday). Weekend and holiday messages must be responded to by the end of the next business day.
+
+9.2 Sellers must maintain a message response rate of at least 90% measured on a rolling thirty (30) day basis. Falling below this threshold triggers an automated performance warning.
+
+9.3 All seller-to-customer communication must occur through the platform's messaging system. Sellers may not direct customers to external communication channels, personal email addresses, or phone numbers for the purpose of circumventing platform oversight.
+
+9.4 Sellers must communicate in the primary language of the marketplace region in which they are selling. Listings and customer communications in other languages are supplementary and do not satisfy this requirement.
+
+9.5 Automated responses are permitted but must be followed by a personalized response within the 24-hour window. An auto-response alone does not satisfy the communication requirement.
+
+Section 10: Buyer Protection Program
+
+10.1 All marketplace purchases are automatically enrolled in the Buyer Protection Program at no additional cost to the customer. This program provides the protections described in Section 3 (Buyer Protection Guarantee) as well as the following additional benefits.
+
+10.2 Purchase Price Protection: If a marketplace item drops in price by more than 10% within seven (7) days of purchase, the customer may request a price adjustment credit. This benefit is limited to two (2) claims per customer per calendar month and is capped at $50.00 per claim.
+
+10.3 Extended Dispute Window: If a seller's account is suspended or terminated while a customer has an open order or is within the return window, the customer's dispute window is automatically extended to sixty (60) calendar days from the original delivery date.
+
+10.4 Authenticity Guarantee: All items sold in categories designated as "Authenticity Verified" (luxury goods, electronics, branded apparel) undergo random spot-check inspections. Items that fail authenticity verification are removed, and affected customers are notified and refunded.
+
+Section 11: Marketplace Commission and Fee Structure
+
+11.1 The platform charges a referral commission on all marketplace sales. The standard commission rate is 15% of the total sale price, including shipping charges collected from the customer. Commission rates vary by category: Electronics 8%, Apparel and Accessories 17%, Home and Garden 15%, Books and Media 12%, Health and Beauty 15%, and Sports and Outdoors 14%.
+
+11.2 A per-transaction closing fee of $1.99 applies to all sales. This fee is in addition to the referral commission.
+
+11.3 Sellers on the Professional plan ($39.99 per month) receive a 1% commission discount across all categories and are exempt from the per-transaction closing fee.
+
+11.4 Commission and fees are deducted from the sale proceeds before disbursement to the seller. Disbursements occur on a bi-weekly cycle, with a fourteen (14) day holding period from the date of delivery confirmation.
+
+11.5 If a refund is issued for a marketplace transaction, the referral commission is credited back to the seller, but the per-transaction closing fee of $1.99 is non-refundable.
+
+Section 12: Seller Account Suspension Criteria
+
+12.1 Seller accounts may be suspended under the following conditions: overall rating drops below 3.0 stars for thirty (30) consecutive days, order defect rate exceeds 3% over a sixty (60) day period, confirmed counterfeit violations (see Section 8), failure to fulfill orders for more than five (5) consecutive business days without notification, or engagement in prohibited activities including review manipulation, fee circumvention, or customer data misuse.
+
+12.2 Suspension durations are tiered: first suspension is seven (7) days, second suspension within twelve (12) months is thirty (30) days, and third suspension within twelve (12) months results in permanent termination.
+
+12.3 During suspension, all active listings are deactivated, pending orders must still be fulfilled, and the seller cannot create new listings or modify existing ones. Disbursements are held until the suspension is lifted or a final account review is completed.
+
+12.4 Sellers may appeal a suspension within ten (10) business days by submitting a written Plan of Action detailing the root cause, corrective actions taken, and preventive measures implemented. Appeals are reviewed within five (5) business days.
+
+Section 13: First-Party vs Marketplace Warranty Differences
+
+13.1 The platform's extended warranty program ("PlatformCare") is available only for first-party items. PlatformCare provides coverage for defects and malfunctions beyond the manufacturer's warranty for a period of one (1) to three (3) years depending on the plan purchased.
+
+13.2 Marketplace items are covered only by the manufacturer's warranty, if any, as provided by the seller. The platform does not extend, administer, or guarantee any warranty on marketplace items.
+
+13.3 If a seller explicitly advertises a warranty on a marketplace listing, the seller is solely responsible for honoring that warranty. The platform will enforce seller-advertised warranties as a listing accuracy matter, and failure to honor an advertised warranty constitutes an order defect.
+
+13.4 Customers purchasing marketplace items in warranty-sensitive categories (electronics, appliances, automotive parts) will see a prominent notice that PlatformCare is not available and that warranty service is the seller's responsibility.
+
+13.5 For marketplace items sold through the Platform Fulfilled program, the platform offers an optional Marketplace Protection Plan at $4.99 (items under $50), $9.99 (items $50 to $200), or $19.99 (items $200 to $500), providing one (1) year of coverage for defects and malfunctions. Claims under this plan are administered by the platform and do not require seller involvement.
+
+This policy is binding on all marketplace sellers upon account registration and is incorporated by reference into the Marketplace Seller Agreement. Violations may result in penalties, suspension, or termination as described herein. For seller support, contact marketplace-support@platform.com or access the Seller Help Center through the Seller Dashboard.
